@@ -22,7 +22,7 @@
     </script>
     <meta
       name="description"
-      content="Broken Window Theory and how we established visual systems at scale."
+      content="Finding and fixing the small problems that made Kumu's app feel neglected, using the design system as the benchmark."
     />
     <link
       rel="canonical"
@@ -39,7 +39,7 @@
     <meta property="og:title" content="Fixing Broken Windows - Leroy Almeida" />
     <meta
       property="og:description"
-      content="Broken Window Theory and how we established visual systems at scale."
+      content="Finding and fixing the small problems that made Kumu's app feel neglected, using the design system as the benchmark."
     />
 
     <!-- Twitter -->
@@ -54,14 +54,16 @@
     />
     <meta
       property="twitter:description"
-      content="Broken Window Theory and how we established visual systems at scale."
+      content="Finding and fixing the small problems that made Kumu's app feel neglected, using the design system as the benchmark."
     />
 
     <link rel="stylesheet" href="../style.css" />
     <link rel="stylesheet" href="../styles/toc.css" />
     <link rel="stylesheet" href="../styles/strewn.css" />
+    <link rel="stylesheet" href="../styles/case-study.css" />
     <script src="../scripts/toc.js" defer></script>
     <script src="../scripts/strewn.js" defer></script>
+    <script src="../scripts/case-study.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -96,7 +98,7 @@
       }
     </script>
   </head>
-  <body>
+  <body class="cs">
     <a href="#main-content" class="skip-link">Skip to content</a>
     <div class="container" id="main-content">
       <header>
@@ -118,412 +120,245 @@
           </svg>
           <span class="label mono">Back</span>
         </a>
+        <span class="cs-meta label">Kumu · Design lead</span>
         <h1>Fixing Broken Windows</h1>
-        <p class="lead muted">
-          Broken Window Theory and how we established visual systems at scale
+        <p class="lead">
+          Finding and fixing the small problems that made an app feel
+          neglected.
         </p>
-        <img
-          src="../images/fixing-broken-windows/image_01.webp"
-          alt="Fixing Broken Windows Hero"
-        />
+        <p class="cs-intro">
+          At Kumu, we went after the everyday friction users had learned to
+          live with: hidden settings, low contrast, accidental taps, and
+          inconsistent buttons. With our design system as the benchmark, we
+          fixed them in a few weeks. Complaints went down, accidental gifts
+          and stream exits dropped, and video watch time went up.
+        </p>
       </header>
 
-      <section class="section">
-        <p>
-          In 1982, James Wilson and George Kelling described what became known
-          as the Broken Window Theory: visible signs of disorder, like a broken
-          window left unfixed, tell people nobody cares about a place. That
-          sense of neglect makes worse behavior easier. Fix the small things
-          quickly and a neighborhood feels orderly and safe again.
-        </p>
-        <p>
-          Digital products work the same way. Unclear buttons, broken links, and
-          inconsistent design elements are small on their own, but together they
-          make a product feel neglected and the experience worse.
-        </p>
-      </section>
+      <main>
+        <figure class="cs-wide">
+          <img
+            class="cs-wide-img cs-wide-img--contained"
+            src="../images/fixing-broken-windows/image_01.webp"
+            alt="Kumu's bottom navigation bar with the new icon style"
+            width="1024"
+            height="883"
+          />
+        </figure>
 
-      <section class="section">
-        <h2>Why small fixes matter</h2>
-        <ul>
-          <li>
-            <strong>User satisfaction.</strong> Small inefficiencies compound
-            for people who repeat the same actions daily. Fixing them is often
-            worth more than a new feature.
-          </li>
-          <li>
-            <strong>Usability and trust.</strong> Fixing minor issues shows we
-            care about quality, and users see their feedback acted on.
-          </li>
-          <li>
-            <strong>Business impact.</strong> Fewer obstacles means people
-            engage more and stay longer.
-          </li>
-        </ul>
-      </section>
+        <h2>Why small things matter</h2>
+        <p>
+          The Broken Window Theory says visible signs of disorder, like a
+          broken window left unfixed, tell people nobody cares about a place.
+          Products work the same way. A confusing button or an inconsistent
+          icon is small on its own, but together they make an app feel
+          neglected. For people who repeat the same actions every day, fixing
+          them is often worth more than a new feature.
+        </p>
 
-      <section class="section">
         <h2>Finding the broken windows</h2>
-        <p>
-          At Kumu we used three sources to surface problems users had learned
-          to live with:
-        </p>
+        <p>Users rarely report this kind of friction, so we went looking:</p>
         <ul>
           <li>
-            <strong>App store reviews.</strong> We went through iOS and Google
-            Play reviews for recurring complaints like "why is this so hard to
-            find?" or "I keep accidentally tapping the wrong button."
+            <strong>App store reviews</strong>, for recurring complaints like
+            “why is this so hard to find?”
           </li>
           <li>
-            <strong>User research synthesis.</strong> We looked back through
-            research sessions for hesitation, mis-taps, and workarounds that
-            people never mentioned but clearly did.
+            <strong>Past research sessions</strong>, for hesitation, mis-taps,
+            and workarounds people never mentioned.
           </li>
           <li>
-            <strong>Heuristic audit.</strong> We reviewed the app against
-            consistency, visibility, error prevention, and accessibility. This
-            caught contrast failures and inconsistent buttons that no single
-            user would report.
-          </li>
-        </ul>
-      </section>
-
-      <section class="section">
-        <h2>A design system as the benchmark</h2>
-        <p>
-          The fixes were guided by a design system we created for Kumu, unified
-          across iOS and Android, covering color, typography, iconography, and
-          component behavior. Anywhere the live product deviated from it was a
-          broken window.
-        </p>
-        <ul>
-          <li>
-            <strong>Icon consistency.</strong> The system specified one icon
-            style with rules for outline vs filled states. The app used several
-            icon sets.
-          </li>
-          <li>
-            <strong>Button standards.</strong> The system made Kumu Blue
-            (#499CE4) the primary action color, with no gradients. The app had
-            buttons in many colors and gradient styles.
-          </li>
-          <li>
-            <strong>Contrast requirements.</strong> The system set minimum
-            contrast ratios for text and interactive elements. Several screens
-            failed them.
+            <strong>A heuristic audit</strong>, which caught contrast failures
+            and inconsistent buttons no single user would report.
           </li>
         </ul>
         <p>
-          This turned the audit from subjective ("this feels inconsistent") to
-          objective ("this doesn't match the spec"), and made prioritization
-          easier: we were asking to meet agreed standards, not arguing taste.
-        </p>
-      </section>
-
-      <section class="section">
-        <h2>The fixes, before and after</h2>
-        <p>
-          The highest-impact fixes targeted three things: fewer "Where do I
-          find X?" complaints, better legibility and accessibility, and less
-          confusion around primary actions.
+          The benchmark was a design system we built for Kumu across iOS and
+          Android. Anywhere the live app didn't match it was a broken window.
+          That turned “this feels inconsistent” into “this doesn't match the
+          spec,” which made the fixes much easier to prioritize.
         </p>
 
-        <h3>Navigation icons</h3>
+        <h2>The fixes</h2>
         <p>
-          Feedback and usability testing showed users didn't recognize our menu
-          icons and found content by trial and error. We made the menu labels
-          always visible. Navigation-related complaints went down after launch.
+          We aimed at three things: fewer “where do I find this?” complaints,
+          better legibility, and less confusion around primary actions.
+        </p>
+
+        <h3>Like and Gift, side by side</h3>
+        <p>
+          Viewers spamming likes kept sending gifts by accident, which cost them money. We removed the Like button in favor of double-tapping anywhere, and made the remaining buttons larger. Accidental gifts, and the refund requests they caused, went down.
         </p>
         <div class="strewn">
           <figure>
-            <img
-              src="../images/fixing-broken-windows/image_03.png"
-              alt="Before: Navigation Icons"
-            />
-            <figcaption>Before: icon-only menu items</figcaption>
-          </figure>
-          <figure>
-            <img
-              src="../images/fixing-broken-windows/image_04.png"
-              alt="After: Navigation Icons"
-            />
-            <figcaption>After: labels always visible</figcaption>
-          </figure>
-        </div>
-
-        <h3>Contrast and legibility</h3>
-        <p>
-          Users struggled to read low-contrast text and mistook unselected
-          toggles for disabled ones because the grays were too light. We
-          removed tiny, low-contrast text and moved to darker grays for both
-          text and toggles. Core UI elements now pass WCAG AA contrast.
-        </p>
-        <div class="strewn">
-          <figure>
-            <img
-              src="../images/fixing-broken-windows/image_05.png"
-              alt="Before: Low contrast text"
-            />
-            <figcaption>Before: light grays, tiny text</figcaption>
-          </figure>
-          <figure>
-            <img
-              src="../images/fixing-broken-windows/image_06.png"
-              alt="After: Improved contrast"
-            />
-            <figcaption>After: darker grays for text and toggles</figcaption>
-          </figure>
-        </div>
-
-        <h3>Notifications</h3>
-        <p>
-          Users often called Kumu's notifications spammy. They could change
-          them, but Notification Settings was buried under Profile Settings. We
-          added a shortcut at the top-right of the Notifications page, so
-          preferences were always one tap away. "How do I turn off
-          notifications?" complaints went down.
-        </p>
-        <div class="strewn">
-          <figure>
-            <img
-              src="../images/fixing-broken-windows/image_07.png"
-              alt="Before: Buried notification settings"
-            />
-            <figcaption>Before: settings buried under Profile</figcaption>
-          </figure>
-          <figure>
-            <img
-              src="../images/fixing-broken-windows/image_08.png"
-              alt="After: Accessible notification settings"
-            />
-            <figcaption>After: settings shortcut on the Notifications page</figcaption>
-          </figure>
-        </div>
-
-        <h3>Video posts</h3>
-        <p>
-          Video posts in the feed had large white margins, and users had to tap
-          to play them. We resized videos to the full screen width and set them
-          to auto-play when scrolled into view. Watch time went up.
-        </p>
-        <div class="strewn">
-          <figure>
-            <img
-              src="../images/fixing-broken-windows/image_09.png"
-              alt="Before: Video posts with white margins"
-            />
-            <figcaption>Before: white margins, tap to play</figcaption>
-          </figure>
-          <figure>
-            <img
-              src="../images/fixing-broken-windows/image_10.png"
-              alt="After: Full-width auto-playing videos"
-            />
-            <figcaption>After: full-width, auto-playing video</figcaption>
-          </figure>
-        </div>
-
-        <h3>Icon consistency</h3>
-        <p>
-          Kumu mixed icon styles across the interface, which made it feel
-          inconsistent and hurt the brand. We redrew icons in one style:
-          outline for unselected, filled for selected. Updating just the most
-          visible ones, like navigation, was an 80/20 win.
-        </p>
-        <div class="strewn">
-          <figure>
-            <img
-              src="../images/fixing-broken-windows/image_11.png"
-              alt="Before: Inconsistent icon styles"
-            />
-            <figcaption>Before: mixed icon styles</figcaption>
-          </figure>
-          <figure>
-            <img
-              src="../images/fixing-broken-windows/image_12.png"
-              alt="After: Consistent icon style"
-            />
-            <figcaption>After: one style, outline vs filled for state</figcaption>
-          </figure>
-        </div>
-
-        <h3>Button consistency</h3>
-        <p>
-          The primary button looked different all over the app. We made Kumu
-          Blue (#499CE4) the <em>only</em> primary button color and dropped the
-          gradients. A consistent, recognizable primary button reduced users'
-          cognitive load.
-        </p>
-        <div class="strewn">
-          <figure>
-            <img
-              src="../images/fixing-broken-windows/image_13.png"
-              alt="Before: Inconsistent button styles"
-            />
-            <figcaption>Before: primary buttons in mixed styles</figcaption>
-          </figure>
-          <figure>
-            <img
-              src="../images/fixing-broken-windows/image_14.png"
-              alt="After: Standardized button style"
-            />
-            <figcaption>After: Kumu Blue, no gradients</figcaption>
-          </figure>
-          <figure>
-            <img
-              src="../images/fixing-broken-windows/image_15.png"
-              alt="Before: More inconsistent buttons"
-            />
-            <figcaption>Before: more mixed button styles</figcaption>
-          </figure>
-          <figure>
-            <img
-              src="../images/fixing-broken-windows/image_16.png"
-              alt="After: More standardized buttons"
-            />
-            <figcaption>After: standardized primary buttons</figcaption>
-          </figure>
-        </div>
-
-        <h3>Livestream controls: Minimize and Close</h3>
-        <p>
-          Minimize and Close sat side by side in the livestream interface, so
-          users often closed a stream when they meant to minimize it. We moved
-          Minimize to the far left and Close into a kebab menu, so closing
-          always takes two taps. Accidental stream exits went down.
-        </p>
-        <div class="strewn">
-          <figure>
-            <img
-              src="../images/fixing-broken-windows/image_17.png"
-              alt="Before: Minimize and Close buttons too close"
-            />
-            <figcaption>Before: Minimize and Close side by side</figcaption>
-          </figure>
-          <figure>
-            <img
-              src="../images/fixing-broken-windows/image_18.png"
-              alt="After: Separated controls"
-            />
-            <figcaption>After: Minimize on the left, Close in the kebab menu</figcaption>
-          </figure>
-        </div>
-
-        <h3>Livestream controls: Like and Gift</h3>
-        <p>
-          Like and Gift were also side by side, so users spamming likes would
-          accidentally send gifts, which cost money. We enlarged the icon
-          buttons, removed Like, and let viewers double-tap anywhere instead. Accidental gift sends and the
-          refund requests they caused went down.
-        </p>
-        <div class="strewn">
-          <figure>
-            <img
-              src="../images/fixing-broken-windows/image_19.png"
-              alt="Before: Like and Gift buttons too close"
-            />
+            <img src="../images/fixing-broken-windows/image_19.png" alt="Before: Like and Gift side by side" />
             <figcaption>Before: Like and Gift side by side</figcaption>
           </figure>
           <figure>
-            <img
-              src="../images/fixing-broken-windows/image_20.png"
-              alt="After: Improved button layout"
-            />
+            <img src="../images/fixing-broken-windows/image_20.png" alt="After: larger buttons, double-tap to like" />
             <figcaption>After: larger buttons, double-tap to like</figcaption>
           </figure>
         </div>
 
-        <h3>Gradient removal</h3>
+        <h3>Minimize and Close, side by side</h3>
         <p>
-          The UI used brand-color gradients that often gave poor contrast
-          behind white text. We replaced them with solid brand colors that
-          contrast well, and made buttons larger.
+          Viewers often closed a stream when they meant to minimize it. We moved Minimize to the far left and put Close in a menu, so closing always takes two taps. Accidental exits went down.
         </p>
         <div class="strewn">
           <figure>
-            <img
-              src="../images/fixing-broken-windows/image_21.png"
-              alt="Before: Poor contrast gradients"
-            />
-            <figcaption>Before: gradients behind white text</figcaption>
+            <img src="../images/fixing-broken-windows/image_17.png" alt="Before: Minimize and Close side by side" />
+            <figcaption>Before: Minimize and Close side by side</figcaption>
           </figure>
           <figure>
-            <img
-              src="../images/fixing-broken-windows/image_22.png"
-              alt="After: Solid colors with good contrast"
-            />
-            <figcaption>After: solid brand colors, larger buttons</figcaption>
+            <img src="../images/fixing-broken-windows/image_18.png" alt="After: Minimize on the left, Close in the menu" />
+            <figcaption>After: Minimize on the left, Close in the menu</figcaption>
           </figure>
         </div>
 
-        <h3>Wallet dark mode</h3>
+        <h3>Icons nobody recognized</h3>
         <p>
-          The Wallet was the only dark-mode screen in the app, and no one knew
-          why. Its brand-colored copy was also hard to read. We moved it to
-          light mode, used solid colors instead of gradients, and kept brand
-          colors out of the text.
+          Users didn't recognize the menu icons and found things by trial and error. We made the labels always visible, and navigation complaints went down.
         </p>
         <div class="strewn">
           <figure>
-            <img
-              src="../images/fixing-broken-windows/image_23.png"
-              alt="Before: Inconsistent dark mode"
-            />
-            <figcaption>Before: the only dark-mode screen in the app</figcaption>
+            <img src="../images/fixing-broken-windows/image_03.png" alt="Before: icon-only menu items" />
+            <figcaption>Before: icon-only menu items</figcaption>
           </figure>
           <figure>
-            <img
-              src="../images/fixing-broken-windows/image_24.png"
-              alt="After: Consistent light mode"
-            />
-            <figcaption>After: light mode, solid colors, readable copy</figcaption>
+            <img src="../images/fixing-broken-windows/image_04.png" alt="After: labels always visible" />
+            <figcaption>After: labels always visible</figcaption>
           </figure>
         </div>
-      </section>
 
-      <section class="section">
+        <h3>Buried notification settings</h3>
+        <p>
+          Users called the notifications spammy, but the settings were buried under Profile. A shortcut on the Notifications page put them one tap away, and “how do I turn these off?” complaints went down.
+        </p>
+        <div class="strewn">
+          <figure>
+            <img src="../images/fixing-broken-windows/image_07.png" alt="Before: settings buried under Profile" />
+            <figcaption>Before: settings buried under Profile</figcaption>
+          </figure>
+          <figure>
+            <img src="../images/fixing-broken-windows/image_08.png" alt="After: a settings shortcut on the Notifications page" />
+            <figcaption>After: a settings shortcut on the Notifications page</figcaption>
+          </figure>
+        </div>
+
+        <h3>Videos that didn't fill the screen</h3>
+        <p>
+          Feed videos had wide white margins and needed a tap to play. We made them full width and set them to play when scrolled into view. Watch time went up.
+        </p>
+        <div class="strewn">
+          <figure>
+            <img src="../images/fixing-broken-windows/image_09.png" alt="Before: white margins, tap to play" />
+            <figcaption>Before: white margins, tap to play</figcaption>
+          </figure>
+          <figure>
+            <img src="../images/fixing-broken-windows/image_10.png" alt="After: full width, plays on scroll" />
+            <figcaption>After: full width, plays on scroll</figcaption>
+          </figure>
+        </div>
+
+        <h3>Low contrast</h3>
+        <p>
+          Light grays made text hard to read and made unselected toggles look disabled. We removed the tiniest text and moved to darker grays, and core UI now passes WCAG AA.
+        </p>
+        <div class="strewn">
+          <figure>
+            <img src="../images/fixing-broken-windows/image_05.png" alt="Before: light grays, tiny text" />
+            <figcaption>Before: light grays, tiny text</figcaption>
+          </figure>
+          <figure>
+            <img src="../images/fixing-broken-windows/image_06.png" alt="After: darker grays for text and toggles" />
+            <figcaption>After: darker grays for text and toggles</figcaption>
+          </figure>
+        </div>
+
+        <h3>One primary button</h3>
+        <p>
+          Primary buttons came in many colors and gradients. We made Kumu Blue the only primary button color, with no gradients, so the main action always looks the same.
+        </p>
+        <div class="strewn">
+          <figure>
+            <img src="../images/fixing-broken-windows/image_13.png" alt="Before: primary buttons in mixed styles" />
+            <figcaption>Before: primary buttons in mixed styles</figcaption>
+          </figure>
+          <figure>
+            <img src="../images/fixing-broken-windows/image_14.png" alt="After: Kumu Blue, no gradients" />
+            <figcaption>After: Kumu Blue, no gradients</figcaption>
+          </figure>
+          <figure>
+            <img src="../images/fixing-broken-windows/image_15.png" alt="Before: more mixed button styles" />
+            <figcaption>Before: more mixed button styles</figcaption>
+          </figure>
+          <figure>
+            <img src="../images/fixing-broken-windows/image_16.png" alt="After: standardized primary buttons" />
+            <figcaption>After: standardized primary buttons</figcaption>
+          </figure>
+        </div>
+
+        <h3>One icon style</h3>
+        <p>
+          The app mixed several icon sets. We redrew them in one style, outline when unselected and filled when selected, starting with the most visible ones like navigation.
+        </p>
+        <div class="strewn">
+          <figure>
+            <img src="../images/fixing-broken-windows/image_11.png" alt="Before: mixed icon styles" />
+            <figcaption>Before: mixed icon styles</figcaption>
+          </figure>
+          <figure>
+            <img src="../images/fixing-broken-windows/image_12.png" alt="After: one style, outline and filled for state" />
+            <figcaption>After: one style, outline and filled for state</figcaption>
+          </figure>
+        </div>
+
+        <h3>The Wallet</h3>
+        <p>
+          The Wallet was the app's only dark screen, and no one knew why. Its gradients and brand-colored text were hard to read. We moved it to light mode, used solid colors, and kept brand colors out of the text.
+        </p>
+        <div class="strewn">
+          <figure>
+            <img src="../images/fixing-broken-windows/image_23.png" alt="Before: the only dark screen, with gradients" />
+            <figcaption>Before: the only dark screen, with gradients</figcaption>
+          </figure>
+          <figure>
+            <img src="../images/fixing-broken-windows/image_24.png" alt="After: light mode, solid colors, readable text" />
+            <figcaption>After: light mode, solid colors, readable text</figcaption>
+          </figure>
+        </div>
+
+        <h2>What changed</h2>
         <p>
           None of these were big projects, but together they made the app
           easier to use and showed users we were listening.
         </p>
-      </section>
+        <ul>
+          <li>Navigation and notification complaints went down.</li>
+          <li>Accidental gifts, refund requests, and stream exits went down.</li>
+          <li>Video watch time went up.</li>
+          <li>Core UI passes WCAG AA contrast.</li>
+        </ul>
 
-      <section class="boxed-section">
-        <h2>Key learnings</h2>
-        <ul class="key-learning-list">
+        <h2>What I learned</h2>
+        <ul class="cs-learnings">
           <li>
-            <strong>Small inefficiencies almost always go unreported.</strong>
-            Users get used to friction and stop complaining, so you have to go
-            looking: reviews, research sessions, audits.
+            <strong>You have to go looking.</strong> Users get used to friction
+            and stop complaining about it.
           </li>
           <li>
-            <strong>Accessibility improvements benefit everyone.</strong> Better
-            contrast and larger touch targets help all users, and framing them
-            that way made them easier to prioritize.
+            <strong>A design system makes quality objective.</strong> “Does
+            this match the spec?” is easier to prioritize than “I think this
+            looks better.”
           </li>
           <li>
-            <strong>A design system makes quality objective.</strong> Without
-            one, quality discussions are debates about taste. "Does this match
-            the spec?" is easier to prioritize than "I think this looks
-            better."
-          </li>
-          <li>
-            <strong>Quality work needs a business case.</strong> Changes like
-            these can look like vanity work. Reframing them as "reducing user
-            friction" and tying each fix to real complaints and observed
-            behavior got them prioritized.
-          </li>
-          <li>
-            <strong
-              >Creating organizational change is harder than fixing UI.</strong
-            >
-            The fixes took a few weeks to design and build. Getting leadership
-            to prioritize quality over new features took sustained effort:
-            presenting user feedback, showing the value of consistency, and
-            showing results over time.
+            <strong>Quality work needs a business case.</strong> The fixes took
+            a few weeks. Getting leadership to put quality ahead of new
+            features took much longer, and it worked once each fix was tied to
+            real complaints and observed behavior.
           </li>
         </ul>
-      </section>
+      </main>
     </div>
 
     <footer class="site-footer text-secondary">

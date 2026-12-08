@@ -21,7 +21,7 @@
     </script>
     <meta
       name="description"
-      content="Increasing PAL's online revenue by improving content discovery and accessibility."
+      content="Redesigning Philippine Airlines' website so visitors find what they need and reach booking, especially on mobile. Homepage-to-booking traffic doubled."
     />
     <link
       rel="canonical"
@@ -41,7 +41,7 @@
     />
     <meta
       property="og:description"
-      content="Increasing PAL's online revenue by improving content discovery and accessibility."
+      content="Redesigning Philippine Airlines' website so visitors find what they need and reach booking, especially on mobile. Homepage-to-booking traffic doubled."
     />
 
     <!-- Twitter -->
@@ -56,15 +56,17 @@
     />
     <meta
       property="twitter:description"
-      content="Increasing PAL's online revenue by improving content discovery and accessibility."
+      content="Redesigning Philippine Airlines' website so visitors find what they need and reach booking, especially on mobile. Homepage-to-booking traffic doubled."
     />
 
     <link rel="icon" type="image/png" href="../favicon.png" />
     <link rel="stylesheet" href="../style.css" />
     <link rel="stylesheet" href="../styles/toc.css" />
     <link rel="stylesheet" href="../styles/strewn.css" />
+    <link rel="stylesheet" href="../styles/case-study.css" />
     <script src="../scripts/toc.js" defer></script>
     <script src="../scripts/strewn.js" defer></script>
+    <script src="../scripts/case-study.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -108,7 +110,7 @@
       }
     </script>
   </head>
-  <body>
+  <body class="cs">
     <a href="#main-content" class="skip-link">Skip to content</a>
     <div class="container" id="main-content">
       <header>
@@ -130,393 +132,267 @@
           </svg>
           <span class="label mono">Back</span>
         </a>
-        <div class="case-study-title">
-          <h1>Philippine Airlines Website</h1>
-          <p>
-            Increasing PAL's online revenue by improving content discovery and
-            accessibility
-          </p>
-        </div>
+        <span class="cs-meta label">Philippine Airlines · 2018 · Lead designer</span>
+        <h1>Philippine Airlines Website</h1>
+        <p class="lead">
+          Making the flag carrier's website easier to find your way around, so
+          more visitors reach booking.
+        </p>
+        <p class="cs-intro">
+          PAL wanted to grow online revenue by 20%. I led the redesign of the
+          site's information architecture, navigation, and homepage, working
+          around a booking engine we couldn't touch. In the three months after
+          launch, traffic from the homepage to the booking flow doubled and
+          mobile sessions rose 15%.
+        </p>
       </header>
 
-      <div class="project-summary">
-        <div class="summary-item">
-          <span class="label">Problem</span>
-          <p>Improve the website so PAL increases online revenue by 20%</p>
-        </div>
-        <div class="summary-item">
-          <span class="label">Solution</span>
-          <p>
-            Improve content discovery and overall accessibility especially on
-            mobile
-          </p>
-        </div>
-        <div class="summary-item">
-          <span class="label">Impact</span>
-          <p>
-            15% more mobile sessions, 12% more new users, 28% more visits to
-            other pages, 100% more traffic from home page to booking flow
-          </p>
-        </div>
-        <div class="summary-item">
-          <span class="label">Role</span>
-          <p>
-            Sole designer, conducted benchmark studies, sitemap evaluations,
-            information re-architecture, interface design, and prototyping
-          </p>
-        </div>
-      </div>
+      <main>
+        <figure class="cs-wide cs-hero">
+          <div class="cs-panel">
+            <div class="cs-screens">
+              <img
+                src="../images/philippine-airlines-website/image_13.png"
+                alt="Redesigned PAL homepage on desktop: booking form, Baggage, Seat Upgrade, and Travel Insurance, then Flight Promotions and Travel Extras"
+                width="679"
+                height="1024"
+                style="--ar: 0.663"
+              />
+              <img
+                src="../images/philippine-airlines-website/image_14.png"
+                alt="Redesigned PAL homepage on mobile, with the booking form within thumb reach"
+                width="720"
+                height="1280"
+                style="--ar: 0.5625"
+              />
+            </div>
+          </div>
+          <figcaption>
+            After: the new homepage on desktop and mobile. Key tasks and
+            revenue products sit above the fold.
+          </figcaption>
+        </figure>
 
-      <section class="case-study-content">
+        <h2>Context</h2>
         <p>
           Philippine Airlines is the flag carrier of the Philippines, flying
-          about 15 million passengers a year. In 2018, PAL wanted to grow online
-          revenue by 20%, and its digital marketing team believed a better
-          website could get them there.
+          about 15 million passengers a year. In 2018, its digital marketing
+          team believed a better website could grow online revenue by 20%.
         </p>
-
-        <div class="challenge-box">
-          <blockquote>
-            "How can we improve the website so PAL increases online revenue by
-            20%?"
-          </blockquote>
-        </div>
-
-        <h2>Joining mid-stream as lead designer</h2>
         <p>
-          I joined as a second designer after research was done. Two weeks in,
-          the original designer moved on and I became the lead. I had to earn
-          trust fast with stakeholders who had spent months on research. The
-          research was solid, but the
-          <strong
-            >recommended solutions didn't account for PAL's technical
-            constraints or organizational realities</strong
-          >:
+          I joined as a second designer after the research was done. Two weeks
+          in, the original designer moved on and I became the lead, and only,
+          designer. The research was solid, but its recommendations didn't
+          account for PAL's constraints:
         </p>
         <ul>
           <li>
-            <strong>Legacy booking engine:</strong> The booking flow ran on
-            Amadeus, a third-party system we couldn't redesign without major
-            backend work
+            <strong>A legacy booking engine.</strong> Booking ran on Amadeus,
+            which we couldn't redesign without major backend work.
           </li>
           <li>
-            <strong>Marketing vs. Product tension:</strong> Marketing wanted
+            <strong>Marketing versus Product.</strong> Marketing wanted
             maximum promotional space; Product wanted a clean,
-            conversion-focused page
+            conversion-focused page.
           </li>
           <li>
-            <strong>Mobile traffic vs. desktop revenue:</strong> 60% of traffic
-            was mobile, but 70% of revenue came from desktop bookings
+            <strong>Traffic versus revenue.</strong> 60% of traffic was mobile,
+            but 70% of revenue came from desktop.
           </li>
           <li>
-            <strong>Timeline pressure:</strong> 6 months to launch before peak
-            holiday booking season
+            <strong>Six months to launch</strong>, before the peak holiday
+            booking season.
           </li>
         </ul>
 
         <h2>What the audit found</h2>
         <p>
-          The heuristic evaluation surfaced 20+ issues, mostly around navigation
-          and accessibility, that made content hard to find.
+          A heuristic evaluation surfaced 20+ issues, mostly in navigation and
+          accessibility. Benchmarking PAL's sitemap against other airlines
+          showed the rest: revenue products like baggage and seat upgrades
+          were buried deep, content often wasn't where customers expected it,
+          and some pages appeared in several places.
         </p>
-
         <div class="strewn">
           <figure>
-            <img
-              src="../images/philippine-airlines-website/image_03.png"
-              alt="Heuristic evaluation finding: navigation usability issue"
-            />
+            <img src="../images/philippine-airlines-website/image_03.png" alt="Heuristic evaluation finding: navigation usability issue" />
           </figure>
           <figure>
-            <img
-              src="../images/philippine-airlines-website/image_04.png"
-              alt="Heuristic evaluation finding: content accessibility issue"
-            />
+            <img src="../images/philippine-airlines-website/image_04.png" alt="Heuristic evaluation finding: content accessibility issue" />
           </figure>
           <figure>
-            <img
-              src="../images/philippine-airlines-website/image_03.png"
-              alt="Heuristic evaluation finding: information architecture issue"
-            />
+            <img src="../images/philippine-airlines-website/image_05.png" alt="Heuristic evaluation finding: mobile usability issue" />
           </figure>
           <figure>
-            <img
-              src="../images/philippine-airlines-website/image_05.png"
-              alt="Heuristic evaluation finding: mobile usability issue"
-            />
+            <img src="../images/philippine-airlines-website/image_06.png" alt="Heuristic evaluation finding: visual hierarchy issue" />
           </figure>
           <figure>
-            <img
-              src="../images/philippine-airlines-website/image_06.png"
-              alt="Heuristic evaluation finding: visual hierarchy issue"
-            />
+            <img src="../images/philippine-airlines-website/image_07.png" alt="Heuristic evaluation finding: discoverability issue" />
           </figure>
           <figure>
-            <img
-              src="../images/philippine-airlines-website/image_07.png"
-              alt="Heuristic evaluation finding: discoverability issue"
-            />
-          </figure>
-          <figure>
-            <img
-              src="../images/philippine-airlines-website/image_05.png"
-              alt="Heuristic evaluation finding: content organization issue"
-            />
-          </figure>
-          <figure>
-            <img
-              src="../images/philippine-airlines-website/image_08.png"
-              alt="Heuristic evaluation finding: user flow issue"
-            />
+            <img src="../images/philippine-airlines-website/image_08.png" alt="Heuristic evaluation finding: user flow issue" />
           </figure>
         </div>
-
-        <p>Benchmarking PAL's sitemap against other airlines showed that:</p>
-        <ul>
-          <li>
-            Revenue-generating content, like baggage and seat upgrades, was
-            buried deep in the site.
-          </li>
-          <li>Content often wasn't where customers expected it.</li>
-          <li>Some pages were repeated across the site, adding to the overload.</li>
-        </ul>
-
         <div class="strewn">
           <figure>
-            <img
-              src="../images/philippine-airlines-website/image_02.png"
-              alt="Philippine Airlines homepage before the redesign"
-            />
-            <figcaption>
-              Philippine Airlines' homepage before the redesign
-            </figcaption>
+            <img src="../images/philippine-airlines-website/image_02.png" alt="Philippine Airlines homepage before the redesign" />
+            <figcaption>The homepage before the redesign</figcaption>
           </figure>
           <figure>
-            <img
-              src="../images/philippine-airlines-website/image_09.png"
-              alt="Old Sitemap"
-            />
-            <figcaption>
-              Philippine Airlines' sitemap before the redesign
-            </figcaption>
+            <img src="../images/philippine-airlines-website/image_09.png" alt="Philippine Airlines sitemap before the redesign" />
+            <figcaption>The sitemap before the redesign</figcaption>
           </figure>
         </div>
 
         <h2>Deciding what not to fix</h2>
         <p>
-          We couldn't fix 20+ issues in 6 months with the booking engine
-          off-limits. I ran a prioritization workshop with Marketing, Product,
-          and Engineering leads. For each issue we asked: is it blocking
-          revenue, does the fix need backend work, and can we ship it in a phase
-          to show early progress?
+          We couldn't fix 20+ issues in six months with the booking engine
+          off-limits. I ran a prioritization workshop with the Marketing,
+          Product, and Engineering leads. For each issue we asked: is it
+          blocking revenue, does the fix need backend work, and can we ship it
+          early to show progress?
         </p>
-        <h3>The trade-offs we made</h3>
         <ul>
           <li>
-            <strong>Deprioritized the booking flow redesign</strong> because of
-            backend constraints, and focused on
-            <strong>making ancillary revenue easier to find</strong> (baggage,
-            upgrades, insurance).
+            <strong>We left the booking flow alone</strong> and made extras
+            like baggage, upgrades, and insurance easier to find instead.
           </li>
           <li>
-            <strong>Compromised on promotional space</strong>: Marketing got a
-            Flight Promotions section, but
-            <strong>separate from Travel Extras</strong> to reduce cognitive
-            load.
+            <strong>Marketing got a Flight Promotions section</strong>, kept
+            separate from Travel Extras so neither crowds the other.
           </li>
           <li>
-            <strong>Invested heavily in mobile IA</strong>, where users
-            struggled most, and accepted that desktop would get less attention
-            despite its higher revenue.
+            <strong>We invested most in mobile</strong>, where users struggled
+            most, and accepted that desktop would get less attention.
           </li>
         </ul>
         <p>
-          Getting aligned took 3 weeks. Without it, we would have designed
+          Getting aligned took three weeks. Without it, we would have designed
           things Engineering couldn't build or Marketing wouldn't approve.
         </p>
 
         <h2>What we shipped</h2>
         <p>
-          I focused on three bets: fix the information architecture
-          (frontend-only, high impact), surface ancillary products that drove
-          20% of online revenue, and design mobile-first because mobile users
-          bounced at 2x the rate.
+          Three bets: fix the information architecture, which was
+          frontend-only and high impact; surface the extras that drove about
+          20% of online revenue; and design mobile-first, because mobile users
+          bounced at twice the desktop rate.
         </p>
 
-        <h3>Restructure the information architecture</h3>
+        <h3>A sitemap built around tasks</h3>
         <p>
-          We cut redundancies, like About Us links repeated in the main and
-          footer navigation, and built the sitemap around paths to user tasks.
-          Some information still sits a few levels deep, but it's easier to
-          reach from the home page.
+          We cut redundant links, like About Us appearing in both the main and
+          footer navigation, and organized the sitemap around what customers
+          came to do.
         </p>
         <div class="strewn">
           <figure>
-            <img
-              src="../images/philippine-airlines-website/image_10.png"
-              alt="New Sitemap"
-            />
-            <figcaption>
-              New PAL sitemap. Key actions and information are easier to find.
-            </figcaption>
+            <img src="../images/philippine-airlines-website/image_10.png" alt="New sitemap" />
+            <figcaption>The new sitemap, organized around customer tasks</figcaption>
           </figure>
         </div>
 
-        <h3>Make travel information easier to find</h3>
+        <h3>Navigation that matches how travelers think</h3>
         <p>
-          The new main navigation organizes Travel Information the way customers
-          think about it and gives quick access to self-service content that
-          used to be underexposed.
+          The new main navigation groups travel information the way customers
+          think about their trip, and surfaces self-service content that used
+          to be hard to find.
         </p>
         <div class="strewn">
           <figure>
-            <img
-              src="../images/philippine-airlines-website/image_11.png"
-              alt="Navigation Design"
-            />
-            <figcaption>
-              The new top navigation holds nearly everything a customer needs
-              across their journey with Philippine Airlines
-            </figcaption>
+            <img src="../images/philippine-airlines-website/image_11.png" alt="The new top navigation" />
+            <figcaption>The top navigation covers nearly everything across a customer's journey</figcaption>
           </figure>
         </div>
 
-        <h3>Keep primary actions above the fold</h3>
+        <h3>The four main jobs, always above the fold</h3>
         <p>
-          The four main jobs customers come for (booking a flight, checking in,
-          managing a booking, and checking flight status) now live in one form
-          that's always above the fold.
+          Booking a flight, checking in, managing a booking, and checking
+          flight status now live in one form that stays above the fold.
         </p>
         <div class="strewn">
           <figure>
-            <img
-              src="../images/philippine-airlines-website/image_12.png"
-              alt="Key Actions"
-            />
-            <figcaption>
-              Book Flight, Check In, Manage Booking, and Flight Status in one
-              form, always above the fold
-            </figcaption>
+            <img src="../images/philippine-airlines-website/image_12.png" alt="Booking form with Book Flight, Check In, Manage Booking, and Flight Status tabs" />
+            <figcaption>Four jobs in one form</figcaption>
           </figure>
         </div>
 
-        <h3>Separate flight deals from extras</h3>
-        <p>
-          The old design put every promo in one section. We split it into
-          Flight Promotions, for discovering cheap trips, and Travel Extras, for
-          insurance and lounges that add revenue for the airline.
-        </p>
-
-        <h3>Make revenue-generating products visible</h3>
+        <h3>Extras where people can see them</h3>
         <p>
           Extra baggage, seat upgrades, and travel insurance made up about 20%
-          of PAL's online revenue. The new design gives them a spot that stays
-          above the fold on most devices.
+          of online revenue, so they now sit right below the booking form. The
+          old homepage mixed every promo into one section; we split it into
+          Flight Promotions for finding cheap trips and Travel Extras for
+          insurance and lounges.
         </p>
-        <div class="strewn">
-          <figure>
-            <img
-              src="../images/philippine-airlines-website/image_13.png"
-              alt="Revenue Products"
-            />
-            <figcaption>
-              Philippine Airlines' homepage after the redesign
-            </figcaption>
-          </figure>
-        </div>
 
-        <h3>Design for mobile first</h3>
-        <p>
-          On mobile, key actions sit within thumb reach, revenue products sit
-          right below them, and the navigation sticks to the top.
-        </p>
-        <div class="strewn">
-          <figure>
-            <img
-              src="../images/philippine-airlines-website/image_14.png"
-              alt="Mobile Design"
-            />
-            <figcaption>
-              The mobile version keeps key tasks within reach of the thumb.
-            </figcaption>
-          </figure>
-        </div>
-
-        <h2>The mobile bet: designing for traffic, not revenue</h2>
+        <h2>The mobile bet</h2>
         <p>
           The hardest call was investing in mobile when desktop drove most of
-          the revenue. I argued to leadership that
-          <strong>mobile was a conversion problem, not a traffic problem</strong
-          >:
+          the revenue. I argued to leadership that mobile was a conversion
+          problem, not a traffic problem:
         </p>
         <ul>
-          <li>Mobile users had a 2x higher bounce rate than desktop</li>
-          <li>
-            Mobile users who <em>did</em> convert had 30% lower cart abandonment
-          </li>
-          <li>Mobile traffic was growing 15% YoY; desktop was flat</li>
+          <li>Mobile users bounced at twice the desktop rate.</li>
+          <li>Mobile users who did convert abandoned carts 30% less.</li>
+          <li>Mobile traffic was growing 15% a year; desktop was flat.</li>
         </ul>
         <p>
-          Optimizing only for today's desktop revenue would miss where user
-          behavior was heading. What won stakeholders over was reframing mobile
-          from "low revenue" to "<strong>untapped potential</strong>."
+          Reframing mobile from low revenue to untapped potential is what won
+          stakeholders over.
         </p>
-      </section>
 
-      <section class="section">
         <h2>Results</h2>
-        <h3>3 months before vs. after</h3>
-        <ul>
-          <li>+15% mobile sessions, +12% new users</li>
-          <li>-13% homepage dropoff, +100% traffic to booking flow</li>
-          <li>+28% pages per session, +6% session duration</li>
-        </ul>
-        <h3>
-          According to
-          <a href="https://www.sitecore.com/customers/travel/philippine-airlines"
-            >Sitecore</a
-          >
-        </h3>
-        <ul>
-          <li>122% increase in organic search conversions</li>
-          <li>80% increase in web users</li>
-          <li>205% increase in direct search conversions</li>
-          <li>93% increase in web sessions</li>
-          <li>110% increase in social traffic conversions</li>
-        </ul>
-      </section>
-
-      <section class="boxed-section">
-        <h2>Key learnings</h2>
-        <ul>
+        <ul class="cs-stats">
           <li>
-            <strong>Joining mid-stream means building credibility fast.</strong>
-            I had two weeks to absorb months of research and earn trust. Asking
-            informed questions worked better than challenging decisions without
-            data.
-          </li>
-          <li>
-            <strong>Constraints forced us to prioritize.</strong>
-            The legacy booking engine pushed us toward high-impact,
-            frontend-only changes we could ship quickly.
-          </li>
-          <li>
-            <strong
-              >Stakeholder alignment is harder than design execution.</strong
+            <span class="cs-stat-number">2×</span>
+            <span class="cs-stat-label"
+              >Traffic from the homepage to the booking flow</span
             >
-            Design took 8 weeks; aligning Marketing, Product, and Engineering
-            took 3. That alignment was the most valuable thing I did, because it
-            prevented months of rework.
           </li>
           <li>
-            <strong>Watch the leading indicators.</strong>
-            Of the 15+ metrics we tracked, the ones that mattered most were
-            homepage-to-booking-flow traffic (+100%), pages per session (+28%),
-            and bounce rate (-13%). They predicted revenue growth before it
+            <span class="cs-stat-number">+28%</span>
+            <span class="cs-stat-label">Pages per session</span>
+          </li>
+          <li>
+            <span class="cs-stat-number">+15%</span>
+            <span class="cs-stat-label">Mobile sessions</span>
+          </li>
+        </ul>
+        <p>
+          Measured over the three months before and after launch. Homepage
+          drop-off also fell 13%, new users rose 12%, and session duration rose
+          6%.
+        </p>
+        <p>
+          <a href="https://www.sitecore.com/customers/travel/philippine-airlines"
+            >Sitecore's case study</a
+          >
+          of the project reports larger gains over its own timeframe: 122%
+          more organic search conversions, 205% more direct search
+          conversions, 110% more social traffic conversions, and 80% more web
+          users.
+        </p>
+
+        <h2>What I learned</h2>
+        <ul class="cs-learnings">
+          <li>
+            <strong>Joining mid-stream means earning trust fast.</strong> I had
+            two weeks to absorb months of research. Asking informed questions
+            worked better than challenging decisions without data.
+          </li>
+          <li>
+            <strong>Alignment was the most valuable work.</strong> Design took
+            eight weeks; aligning Marketing, Product, and Engineering took
+            three, and it prevented months of rework.
+          </li>
+          <li>
+            <strong>Watch the leading indicators.</strong> Homepage-to-booking
+            traffic, pages per session, and drop-off moved well before revenue
             showed up in sales data.
           </li>
         </ul>
-      </section>
+      </main>
     </div>
 
     <footer class="site-footer text-secondary">

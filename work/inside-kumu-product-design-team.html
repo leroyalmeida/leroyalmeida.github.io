@@ -65,8 +65,10 @@
     <link rel="stylesheet" href="../style.css" />
     <link rel="stylesheet" href="../styles/toc.css" />
     <link rel="stylesheet" href="../styles/strewn.css" />
+    <link rel="stylesheet" href="../styles/case-study.css" />
     <script src="../scripts/toc.js" defer></script>
     <script src="../scripts/strewn.js" defer></script>
+    <script src="../scripts/case-study.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -94,7 +96,7 @@
       }
     </script>
   </head>
-  <body>
+  <body class="cs">
     <a href="#main-content" class="skip-link">Skip to content</a>
     <div class="container" id="main-content">
       <header>
@@ -116,203 +118,148 @@
           </svg>
           <span class="label mono">Back</span>
         </a>
+        <span class="cs-meta label">Kumu · Design lead</span>
         <h1>Inside Kumu: The Product Design Team's Process</h1>
-        <p class="lead muted">
-          A look at the meetings, rituals, and exercises our product design team
-          relies on to build trust and stay efficient
+        <p class="lead">
+          The rituals that kept a remote design team connected and efficient.
         </p>
-        <img
-          src="../images/inside-kumu-product-design-team/image_01.png"
-          alt="Inside Kumu Process Hero"
-        />
+        <p class="cs-intro">
+          A design team runs on trust and communication. Kumu's design team
+          was fully remote, so we had to plan for both: one async check-in a
+          day, three weekly rituals, and regular retros and offsites.
+        </p>
       </header>
 
-      <section class="section">
-        <p>
-          A design team runs on trust and communication. These are the
-          meetings and rituals that built trust on the Kumu Product Design team
-          and kept us connected and efficient.
-        </p>
-      </section>
+      <main>
+        <figure class="cs-wide">
+          <img
+            class="cs-wide-img cs-wide-img--contained"
+            src="../images/inside-kumu-product-design-team/image_01.png"
+            alt="Kumu product design team rituals"
+            width="1024"
+            height="576"
+          />
+        </figure>
 
-      <section class="section">
         <h2>How the team is set up</h2>
-        <ul>
-          <li>
-            <strong>Kumu is a remote-first company.</strong> The design team
-            works fully remotely, so most of this is about staying effective
-            (and sane) while remote.
-          </li>
-          <li>
-            <strong
-              >This is the “design team” process, not the “product team”
-              process.</strong
-            >
-            Kumu product designers belong to two teams. The horizontal “design
-            team” keeps the product consistent and the quality bar high. The
-            vertical “product team”, which we call a “pod”, ships product
-            improvements and builds expertise in a focused area.
-          </li>
-        </ul>
-      </section>
-
-      <section class="section">
-        <h2>Daily: async stand-ups</h2>
-        <h3>"Stand-up" or Status Updates</h3>
-        <ul>
-          <li><strong>Who:</strong> Product designers</li>
-          <li>
-            <strong>What:</strong> Each designer posts what they worked on
-            yesterday and what they're doing today
-          </li>
-          <li><strong>When:</strong> Every Tuesday to Friday, 9:30 am</li>
-          <li>
-            <strong>Why:</strong> To know what others are working on and spot
-            anyone who is blocked
-          </li>
-        </ul>
         <p>
-          This is our only daily ritual. It used to be a 15-minute call, but as
-          the team grew it took too long. Slack updates work better and leave a
-          record of the past few weeks.
+          Kumu designers belong to two teams. The horizontal design team keeps
+          the product consistent and the quality bar high. The vertical product
+          team, which we call a pod, ships improvements in one focused area.
+          This page is about the design team.
         </p>
 
-        <div class="strewn">
-          <figure>
-            <img
-              src="../images/inside-kumu-product-design-team/image_02.png"
-              alt="Team Rituals"
-            />
-            <figcaption>Team rituals</figcaption>
-          </figure>
+        <h2>The rhythm</h2>
+        <div class="table-container">
+          <table>
+            <thead>
+              <tr>
+                <th>Ritual</th>
+                <th>When</th>
+                <th>Why</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Async stand-up</td>
+                <td>Tue to Fri, 9:30 am</td>
+                <td>Know what others are on and spot blockers</td>
+              </tr>
+              <tr>
+                <td>Warm-up</td>
+                <td>Mon, 1 to 2 pm</td>
+                <td>Ease into the week and plan it</td>
+              </tr>
+              <tr>
+                <td>Design critique</td>
+                <td>Wed, 10:30 am to 12 pm</td>
+                <td>Move projects along and share context</td>
+              </tr>
+              <tr>
+                <td>Cooldown</td>
+                <td>Fri, 4 to 5 pm</td>
+                <td>Hang out and relax</td>
+              </tr>
+              <tr>
+                <td>Retrospective</td>
+                <td>Every other Thu</td>
+                <td>Feedback on our process and team</td>
+              </tr>
+              <tr>
+                <td>Offsite</td>
+                <td>Quarterly</td>
+                <td>Learn, bond, and maybe brainstorm</td>
+              </tr>
+            </tbody>
+          </table>
         </div>
-      </section>
 
-      <section class="section">
+        <h2>Daily: a stand-up in Slack</h2>
+        <p>
+          The stand-up used to be a 15-minute call. As the team grew it took
+          too long, so each designer now posts what they did yesterday and
+          what they're doing today. It's faster, and it leaves a record.
+        </p>
+
+        <figure class="cs-wide">
+          <img
+            class="cs-wide-img cs-wide-img--contained"
+            src="../images/inside-kumu-product-design-team/image_02.png"
+            alt="Team rituals across the week"
+            width="1024"
+            height="576"
+          />
+        </figure>
+
         <h2>Weekly: warm-up, critique, and cooldown</h2>
-
-        <h3>Warm-Up</h3>
-        <ul>
-          <li><strong>Who:</strong> Product designers</li>
-          <li><strong>What:</strong> Kick off the week together</li>
-          <li><strong>When:</strong> Every Monday, 1:00–2:00 pm</li>
-          <li>
-            <strong>Why:</strong> To ease into the work week with something
-            light and fun
-          </li>
-        </ul>
-        <p>The hour is split into four 15-minute parts:</p>
-        <ul>
-          <li>
-            <strong>Weekend update:</strong> Everyone shares a weekend
-            highlight, each person nominating the next.
-          </li>
-          <li>
-            <strong>Tasks and blockers:</strong> We check the kanban board to
-            see if anyone is blocked or overloaded.
-          </li>
-          <li>
-            <strong>Critique and meeting schedule:</strong> We plan the week's
-            critiques and meetings in Notion, and each person says if they have
-            work to bring to critique.
-          </li>
-          <li>
-            <strong>Announcements:</strong> Company news and design team
-            updates: brand alignment, design system changes, policies, and
-            hiring.
-          </li>
-        </ul>
-
-        <h3>Design Critique</h3>
-        <ul>
-          <li>
-            <strong>Who:</strong> Product designers, plus any guests the
-            presenter invites (e.g., their PM, tech lead, researcher)
-          </li>
-          <li>
-            <strong>What:</strong> Go through the designs submitted for
-            critique on Tuesday
-          </li>
-          <li><strong>When:</strong> Every Wednesday from 10:30–12:00 pm</li>
-          <li>
-            <strong>Why:</strong> To move projects along, help anyone who's
-            stuck, and share context with the team
-          </li>
-        </ul>
         <p>
-          Critiques at Kumu are not product reviews. They aren't for pitching
-          new ideas or making roadmap decisions. They're a safe space for
-          feedback, focused on unblocking problems, raising quality, keeping
-          the product consistent, and sharing context.
+          <strong>Warm-up</strong> splits an hour into four parts: a weekend
+          highlight from everyone, a check of the kanban board for anyone
+          blocked or overloaded, planning the week's critiques, and team
+          announcements.
+        </p>
+        <p>
+          <strong>Critique</strong> is not a product review. It isn't for
+          pitching ideas or making roadmap calls. It's a safe space for
+          feedback: unblocking problems, raising quality, keeping the product
+          consistent, and sharing context. Presenters can invite their PM,
+          tech lead, or researcher.
+        </p>
+        <p>
+          <strong>Cooldown</strong> exists because remote teams don't get
+          water-cooler chats, so hangout time has to be planned. We play,
+          learn something, or just chat. It's where the team bonds.
         </p>
 
-        <h3>Cooldown</h3>
-        <ul>
-          <li><strong>Who:</strong> Product designers</li>
-          <li><strong>What:</strong> Wrap up the week</li>
-          <li><strong>When:</strong> Every Friday 4:00–5:00 pm</li>
-          <li><strong>Why:</strong> To hang out and relax</li>
-        </ul>
-        <p>
-          Remote teams don't get water-cooler chats, so hangout time has to be
-          planned. It's where we bond, which builds trust. We usually do one
-          of three things:
-          <strong>Play</strong>, <strong>Learn</strong>, or
-          <strong>Chat</strong>.
-        </p>
+        <figure class="cs-wide">
+          <img
+            class="cs-wide-img cs-wide-img--contained"
+            src="../images/inside-kumu-product-design-team/image_03.png"
+            alt="Cooldown activities: play, learn, and chat"
+            width="1024"
+            height="576"
+          />
+        </figure>
 
-        <div class="strewn">
-          <figure>
-            <img
-              src="../images/inside-kumu-product-design-team/image_03.png"
-              alt="Cooldown Activities"
-            />
-            <figcaption>Cooldown activities</figcaption>
-          </figure>
-        </div>
-      </section>
-
-      <section class="section">
         <h2>Monthly and quarterly: retros and offsites</h2>
-
-        <h3>Retrospectives</h3>
-        <ul>
-          <li><strong>Who:</strong> Product designers</li>
-          <li>
-            <strong>What:</strong> Review our current processes and team-wide
-            responsibilities
-          </li>
-          <li><strong>When:</strong> Twice a month, every other Thursday</li>
-          <li>
-            <strong>Why:</strong> To make space for feedback on our processes
-            and our team
-          </li>
-        </ul>
-
-        <h3>Offsites</h3>
-        <ul>
-          <li><strong>Who:</strong> Product designers (and interns)</li>
-          <li>
-            <strong>What:</strong> A full day of activities outside the office
-          </li>
-          <li><strong>When:</strong> Quarterly</li>
-          <li><strong>Why:</strong> To learn, bond, and (maybe) brainstorm</li>
-        </ul>
         <p>
-          We do two kinds of team-building offsites: one with the design team
-          and one with the product teams.
+          Twice a month, a retrospective reviews our process and team-wide
+          responsibilities. Every quarter, we take a full day outside the
+          office. Some offsites are with the design team, others with the
+          product teams.
         </p>
 
-        <div class="strewn">
-          <figure>
-            <img
-              src="../images/inside-kumu-product-design-team/image_04.png"
-              alt="Team Offsite"
-            />
-            <figcaption>Team offsite</figcaption>
-          </figure>
-        </div>
-      </section>
+        <figure class="cs-wide">
+          <img
+            class="cs-wide-img cs-wide-img--contained"
+            src="../images/inside-kumu-product-design-team/image_04.png"
+            alt="Design team offsite"
+            width="1024"
+            height="576"
+          />
+          <figcaption>A team offsite</figcaption>
+        </figure>
+      </main>
     </div>
 
     <footer class="site-footer text-secondary">
