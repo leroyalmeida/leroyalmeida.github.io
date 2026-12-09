@@ -1,0 +1,168 @@
+/* Homepage: bio, then work grouped by company, then side projects. */
+
+.home {
+  padding-top: clamp(40px, 10vh, 96px);
+  padding-bottom: 64px;
+  font-size: 14px;
+}
+
+/* Intro */
+.home-intro {
+  margin-bottom: 0;
+}
+
+.home-intro h1 {
+  margin: 0;
+  font-size: 28px;
+}
+
+.home-role {
+  margin: 4px 0 24px;
+  color: var(--label-color);
+}
+
+.home-intro p:not(.home-role) {
+  max-width: 34em;
+}
+
+.home p {
+  text-wrap: pretty;
+}
+
+.home-links {
+  display: flex;
+  gap: 4px;
+  margin: 16px 0 0 -7px; /* optically align the first logo with the text */
+}
+
+.home-links a {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 6px;
+  color: var(--label-color);
+}
+
+.home-links a:hover {
+  color: var(--heading-color);
+}
+
+.home-links svg {
+  width: 18px;
+  height: 18px;
+  fill: currentColor;
+}
+
+.home-intro p a {
+  text-decoration-color: var(--label-color);
+}
+
+.home-intro p a:hover {
+  text-decoration-color: var(--heading-color);
+}
+
+/* Sections */
+.home-section {
+  margin-top: 56px;
+}
+
+.home-section > .label {
+  display: block;
+  margin-bottom: 20px;
+  font-size: 11px;
+}
+
+/* Work: years in a left column, company and case studies on the right */
+.jobs,
+.job-work,
+.side {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.job {
+  display: grid;
+  grid-template-columns: 88px minmax(0, 1fr);
+  column-gap: 16px;
+  align-items: baseline;
+}
+
+.job + .job {
+  margin-top: 32px;
+}
+
+.job-when {
+  font-family: var(--label-font);
+  font-size: 11px;
+  letter-spacing: 0.02em;
+  color: var(--label-color);
+  white-space: nowrap;
+}
+
+.job-name {
+  margin: 0;
+  font-family: var(--font-family);
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0;
+  line-height: 1.5;
+}
+
+.job-name a {
+  color: var(--heading-color);
+}
+
+.job-desc {
+  margin: 2px 0 0;
+}
+
+/* Case studies under a company: titles only */
+.job-work {
+  display: grid;
+  gap: 4px;
+  margin-top: 10px;
+}
+
+.job-work a,
+.side a {
+  color: var(--link-color);
+  text-decoration-color: var(--label-color);
+}
+
+.job-work a:hover,
+.side a:hover {
+  color: var(--heading-color);
+  text-decoration-color: var(--heading-color);
+}
+
+/* Side projects */
+.side li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  column-gap: 12px;
+}
+
+.side li + li {
+  margin-top: 8px;
+}
+
+.job-work-note {
+  color: var(--label-color);
+}
+
+@media (max-width: 600px) {
+  .job {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .job-when {
+    margin-bottom: 2px;
+  }
+
+  .side li {
+    flex-direction: column;
+  }
+}

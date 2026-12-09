@@ -22,7 +22,7 @@
     </script>
     <meta
       name="description"
-      content="Making ING's support experience a differentiator."
+      content="Redesigning ING Philippines' Help Center so customers get help faster. Customer waiting time fell 23% and average handling time fell 15%."
     />
     <link
       rel="canonical"
@@ -39,7 +39,7 @@
     <meta property="og:title" content="ING Help Center - Leroy Almeida" />
     <meta
       property="og:description"
-      content="Making ING's support experience a differentiator."
+      content="Redesigning ING Philippines' Help Center so customers get help faster. Customer waiting time fell 23% and average handling time fell 15%."
     />
 
     <!-- Twitter -->
@@ -51,14 +51,16 @@
     <meta property="twitter:title" content="ING Help Center - Leroy Almeida" />
     <meta
       property="twitter:description"
-      content="Making ING's support experience a differentiator."
+      content="Redesigning ING Philippines' Help Center so customers get help faster. Customer waiting time fell 23% and average handling time fell 15%."
     />
 
     <link rel="stylesheet" href="../style.css" />
     <link rel="stylesheet" href="../styles/toc.css" />
     <link rel="stylesheet" href="../styles/strewn.css" />
+    <link rel="stylesheet" href="../styles/case-study.css" />
     <script src="../scripts/toc.js" defer></script>
     <script src="../scripts/strewn.js" defer></script>
+    <script src="../scripts/case-study.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -72,7 +74,7 @@
         "@context": "https://schema.org",
         "@type": "Article",
         "headline": "Making ING's Help Center a Differentiator",
-        "description": "How weight reduced customer waiting time by 23% and average handling time by 15% through improved FAQ accessibility and asynchronous chat.",
+        "description": "How we reduced customer waiting time by 23% and average handling time by 15% through improved FAQ accessibility and asynchronous chat.",
         "author": {
           "@type": "Person",
           "name": "Leroy Almeida",
@@ -86,9 +88,9 @@
       }
     </script>
   </head>
-  <body>
+  <body class="cs">
     <a href="#main-content" class="skip-link">Skip to content</a>
-    <div class="container case-study-content" id="main-content">
+    <div class="container" id="main-content">
       <header>
         <a class="back-link" href="../index.html">
           <svg
@@ -108,239 +110,175 @@
           </svg>
           <span class="label mono">Back</span>
         </a>
-        <div class="case-study-title">
-          <h1>ING Help Center</h1>
-          <p>Making ING's support experience a differentiator</p>
-        </div>
+        <span class="cs-meta label">ING Philippines · Lead designer</span>
+        <h1>ING Help Center</h1>
+        <p class="lead">
+          Getting a digital bank's customers the help they need, faster.
+        </p>
+        <p class="cs-intro">
+          Customers often waited 10 minutes or more on Live Chat, even to
+          report fraud. I led the redesign of the app's Help Center: content
+          analysis, information architecture, visual design, prototypes, and
+          usability tests. Customer waiting time fell 23% and average handling
+          time fell 15%.
+        </p>
       </header>
 
-      <div class="project-summary">
-        <div class="summary-item">
-          <span class="label">Problem</span>
-          <p>
-            How can we reduce the time it takes to resolve a customer issue?
-          </p>
-        </div>
-        <div class="summary-item">
-          <span class="label">Solution</span>
-          <p>
-            Improved FAQ accessibility and content, added chat history, made
-            chat asynchronous, and added a chatbot
-          </p>
-        </div>
-        <div class="summary-item">
-          <span class="label">Impact</span>
-          <p>
-            23% reduction in customer waiting time. 15% reduction in average
-            handling time.
-          </p>
-        </div>
-        <div class="summary-item">
-          <span class="label">Role</span>
-          <p>
-            Lead designer, worked on content analysis, information architecture
-            mapping, visual design, prototyping, and usability testing
-          </p>
-        </div>
-      </div>
+      <main>
+        <figure class="cs-wide cs-hero">
+          <div class="cs-phones">
+            <img
+              src="../images/ing-help-center/04.webp"
+              alt="Redesigned Help Center with self-service answers first"
+              width="576"
+              height="1024"
+            />
+            <img
+              src="../images/ing-help-center/07_add chat history.webp"
+              alt="Chat history, keeping past conversations in one place"
+              width="576"
+              height="1024"
+            />
+            <img
+              src="../images/ing-help-center/08_Make chat async.webp"
+              alt="Asynchronous chat, so customers can leave and come back"
+              width="576"
+              height="1024"
+            />
+            <img
+              src="../images/ing-help-center/09_add chatbot.webp"
+              alt="Chatbot surfacing relevant FAQs inside the conversation"
+              width="576"
+              height="1024"
+            />
+          </div>
+          <figcaption>
+            After: self-service first, chat history, asynchronous chat, and a
+            chatbot that answers with FAQs.
+          </figcaption>
+        </figure>
 
-      <section>
+        <h2>Context</h2>
         <p>
-          ING Philippines has two 24/7 customer service channels. In-app
-          Messages work like email: customers send a message and get a reply,
-          usually within 24 hours. Live Chat is for urgent concerns, where a
-          customer care agent helps resolve the issue in real time.
+          ING Philippines has two 24/7 support channels. In-app Messages work
+          like email, with a reply usually within 24 hours. Live Chat is for
+          urgent concerns, where an agent helps in real time.
         </p>
         <p>
-          The problem was that customers often waited ~10 minutes or more to
-          reach an agent on Live Chat. That's a bad experience when you're
-          trying to report fraudulent or unauthorized transactions.
-        </p>
-        <p>
-          Live Chat had also become the default channel, because customers
+          Live Chat had become the default for everything, because customers
           couldn't find answers in the FAQ or on the website. With no way to
-          prioritize chats, "trivial" queries took up agents' time. So ING's
-          leadership challenged us with this:
+          prioritize, trivial questions took up agents' time while someone
+          reporting an unauthorized transaction waited in the queue.
+          Leadership asked us to cut the time it takes to resolve an issue.
         </p>
-      </section>
 
-      <div class="challenge-box">
-        <blockquote>
-          "How might we reduce the time it takes to resolve a customer's issue
-          when they reach out via Live Chat?"
-        </blockquote>
-      </div>
-
-      <section>
-        <h2>Jobs to be done</h2>
-        <ul>
-          <li>
-            <strong>Primary:</strong> When a user with an issue contacts
-            support, I want to address their issue as fast as possible so that
-            they can get back to whatever they need to get done.
-          </li>
-          <li>
-            <strong>Secondary:</strong> When a user contacts the bank about an
-            issue, I want the experience to be pleasant so that they feel taken
-            care of by ING.
-          </li>
-        </ul>
-      </section>
-
-      <section>
-        <h2>Guiding principles</h2>
-        <ul>
-          <li>
-            <strong>Provide support as fast as possible:</strong> Customers
-            shouldn't spend long waiting for an answer.
-          </li>
-          <li>
-            <strong>Get it right the first time:</strong> We don't want
-            customers coming back for the same issue.
-          </li>
-          <li>
-            <strong>Minimize the time to a solution:</strong> If an issue has no
-            true solution, we try to ease the customer's concern.
-          </li>
-          <li>
-            <strong
-              >Drive activation, retention, and engagement metrics:</strong
-            >
-            The solution should move the metrics that matter.
-          </li>
-        </ul>
-      </section>
-
-      <section>
         <h2>Why customers ended up waiting</h2>
-
-        <h3>FAQs were hard to find</h3>
         <p>
-          In interviews, 11 out of 12 customers said they'd try self-service
-          before contacting support. But in the app, they went straight to Live
-          Chat and Send a Message and barely touched the FAQs. When I dug into
-          why, the FAQ entry point turned out to be nearly invisible:
+          In interviews, 11 of 12 customers said they'd try self-service before
+          contacting support. In the app, they went straight to Live Chat and
+          barely touched the FAQs. The FAQ entry point was a thin icon in the
+          top right, failing contrast on the orange header, while the chat
+          button was bright orange and sat right under the thumb.
         </p>
-        <ul>
-          <li>
-            <strong>Poor placement:</strong> It sat at the top right of the
-            screen, an often-overlooked spot.
-          </li>
-          <li>
-            <strong>Poor contrast:</strong> The thin line icon on the bright
-            orange header failed contrast tests. Yikes.
-          </li>
-          <li>
-            <strong>The floating action button has more affordance:</strong> The
-            button for the messaging channels was bright orange on white, at the
-            bottom left within easy reach of the thumb. Very, very easy to tap.
-          </li>
-        </ul>
 
-        <div class="strewn">
-          <figure>
+        <figure class="cs-wide">
+          <div class="cs-phones cs-phones--2">
             <img
               src="../images/ing-help-center/01.webp"
-              alt="ING Help Center showing poor visibility of FAQ entry point"
+              alt="Old Help Center, with a low-contrast FAQ entry point in the header"
+              width="576"
+              height="1024"
             />
-            <figcaption>
-              The entry point to FAQs was poorly placed and had low contrast
-              against the orange header
-            </figcaption>
-          </figure>
-          <figure>
             <img
               src="../images/ing-help-center/02.webp"
-              alt="ING Help Center with messaging options more prominent than self-service"
+              alt="Old Help Center, with messaging options more prominent than self-service"
+              width="576"
+              height="1024"
             />
-            <figcaption>
-              When opening Help Center, the messaging options are more prominent
-              than self-service options
-            </figcaption>
-          </figure>
-        </div>
+          </div>
+          <figcaption>
+            Before: the FAQ entry point was easy to miss, and messaging was the
+            most prominent option.
+          </figcaption>
+        </figure>
 
-        <h3>Self-service content was out of date</h3>
-        <p>
-          Marketing wrote the app's FAQs before launch, guessing at what
-          customers might ask, and hadn't updated them in the two years since.
-          The website's help content was updated more often, so the two no
-          longer matched.
-        </p>
+        <p>Four more things kept the queue long:</p>
+        <ul>
+          <li>
+            <strong>Stale content.</strong> Marketing wrote the app's FAQs
+            before launch and hadn't updated them in two years, so they no
+            longer matched the website.
+          </li>
+          <li>
+            <strong>Manual transcripts.</strong> Regulations require the bank
+            to keep chat records, and agents copied them by hand, adding 2 to 3
+            minutes to every chat.
+          </li>
+          <li>
+            <strong>One customer per agent.</strong> 3 to 4 agents, about 15
+            minutes per chat. A fifth customer had to wait.
+          </li>
+          <li>
+            <strong>Active waiting.</strong> Customers had to keep tapping to
+            hold their session. If it timed out, they lost their place in the
+            queue.
+          </li>
+        </ul>
 
-        <h3>Chat transcripts weren't saved automatically</h3>
-        <p>
-          Regulations require the bank to keep records of its conversations
-          with customers. The chat tool didn't save transcripts, so agents
-          copied them by hand, adding 2-3 minutes to their average handling
-          time.
-        </p>
-
-        <h3>Agents could only talk to one customer at a time</h3>
-        <p>
-          The bank usually had 3-4 agents available, each averaging ~15 minutes
-          per chat. If more than 4 customers reached out at once, the rest had
-          to wait.
-        </p>
-
-        <h3>Messages only arrived once a "connection" was made</h3>
-        <p>
-          Because of a technical limitation of the chat platform, customers had
-          to actively wait for an agent to connect, tapping the screen to keep
-          their session alive. If the session timed out, they were disconnected
-          and had to queue again.
-        </p>
-      </section>
-
-      <section>
         <h2>Five fixes, weighed by impact and effort</h2>
         <p>
-          No single fix would solve everything. Leadership wanted a chatbot, but
-          that couldn't ship quickly. So we looked at a range of improvements
-          and judged each one on how well it served our jobs to be done, how
-          much it changed the existing product, and how much effort it took to
-          build.
+          Leadership wanted a chatbot, but it couldn't ship quickly, and no
+          single fix would solve everything. We scored each option on how much
+          it changed the product, how much effort it took, and how much it
+          would help.
         </p>
 
-        <h3>Make FAQs more accessible</h3>
-        <p>
-          I redesigned Help Center so FAQs are the first thing customers see,
-          encouraging them to look for answers before contacting support.
-        </p>
-        <p>
-          A few stakeholders wanted to actively discourage customers from using
-          Live Chat. I disagreed. We want customers to self-serve first, but
-          for "high-touchpoint, high-urgency" cases like reporting fraud or
-          blocking a card, they should reach a human as fast as possible.
-        </p>
-        <p class="muted">
-          Level of change 2/5, effort 2/5, impact 5/5.
-        </p>
-
-        <div class="strewn">
-          <figure>
-            <img src="../images/ing-help-center/03.webp" alt="Iterations" />
-            <figcaption>Iterations of the Help Center page</figcaption>
-          </figure>
-          <figure>
-            <img src="../images/ing-help-center/04.webp" alt="Self-service" />
-            <figcaption>
-              Self-service options are now the first thing customers see when
-              they visit Help Center
-            </figcaption>
-          </figure>
+        <div class="table-container">
+          <table>
+            <thead>
+              <tr>
+                <th>Fix</th>
+                <th>Change</th>
+                <th>Effort</th>
+                <th>Impact</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>FAQs first in Help Center</td><td>2/5</td><td>2/5</td><td>5/5</td></tr>
+              <tr><td>Restructured help content</td><td>1/5</td><td>2/5</td><td>3/5</td></tr>
+              <tr><td>Chat history</td><td>2/5</td><td>3/5</td><td>5/5</td></tr>
+              <tr><td>Asynchronous chat</td><td>5/5</td><td>5/5</td><td>5/5</td></tr>
+              <tr><td>Chatbot</td><td>5/5</td><td>5/5</td><td>5/5</td></tr>
+            </tbody>
+          </table>
         </div>
 
-        <h3>Improve Help content and structure</h3>
+        <h3>FAQs first, a human when it matters</h3>
         <p>
-          We studied how apps like Grab, Citibank, and Revolut structure their
-          help sections, to learn which patterns our customers already
-          understood. Then we compared what customers frequently asked and
-          what was on our website against the structure we wanted.
+          I redesigned Help Center so FAQs are the first thing customers see.
+          Some stakeholders wanted to go further and discourage Live Chat. I
+          disagreed: customers should self-serve first, but for urgent cases
+          like reporting fraud or blocking a card, they should reach a person
+          as fast as possible.
         </p>
-        <p class="muted">
-          Level of change 1/5, effort 2/5, impact 3/5. This was also a
-          prerequisite for the chatbot.
+
+        <figure class="cs-wide">
+          <img
+            class="cs-wide-img"
+            src="../images/ing-help-center/03.webp"
+            alt="Iterations of the Help Center page"
+            width="2000"
+            height="1198"
+          />
+          <figcaption>Iterations of the Help Center page</figcaption>
+        </figure>
+
+        <h3>Help content that could be reused</h3>
+        <p>
+          We studied how Grab, Citibank, and Revolut structure their help, then
+          compared what customers asked with what was on our app and website.
+          With our UX writer, I restructured the content so it could be reused
+          across Help Center, the website, and later the chatbot.
         </p>
 
         <div class="strewn">
@@ -350,11 +288,10 @@
             data-width="0.58"
             data-rotate="-1.5"
           >
-            <img src="../images/ing-help-center/05.webp" alt="Benchmarking" />
+            <img src="../images/ing-help-center/05.webp" alt="Benchmarking help content" />
             <figcaption>
-              I cross-referenced what we had in the app with what we had on the
-              website and benchmarked it against Help content from other
-              commonly used financial apps
+              Our app and website help content, benchmarked against other
+              financial apps
             </figcaption>
           </figure>
           <figure
@@ -365,135 +302,70 @@
           >
             <img
               src="../images/ing-help-center/06_information architecture.webp"
-              alt="IA"
+              alt="Restructured information architecture of help content"
             />
             <figcaption>
-              With help from our UX writer, I restructured the information
-              architecture of our Help content for both the app and the website
+              The restructured information architecture for the app and
+              website
             </figcaption>
           </figure>
         </div>
 
-        <h3>Add chat history</h3>
+        <h3>Chat history</h3>
         <p>
-          Previously, chats with instructions or solutions disappeared when
-          they ended. Chat history keeps them in one place for customers, and
-          lets agents see past conversations without leaving the current one.
-        </p>
-        <p>
-          It also cut agents' after-chat work, like copying transcripts or
-          re-sending instructions by in-app message, which took ~1 hour of each
-          agent's day. Lower handling time meant agents could help more
-          customers per day.
-        </p>
-        <p class="muted">
-          Level of change 2/5, effort 3/5, impact 5/5.
+          Chats with instructions used to disappear when they ended. Now
+          customers can find them again, and agents can see past conversations
+          without leaving the current one. It also cut after-chat work like
+          copying transcripts, which had taken about an hour of each agent's
+          day.
         </p>
 
-        <div class="strewn">
-          <figure>
-            <img
-              src="../images/ing-help-center/07_add chat history.webp"
-              alt="Chat History"
-            />
-            <figcaption>
-              Customers can now keep track of their previous chats with the
-              bank
-            </figcaption>
-          </figure>
-        </div>
-
-        <h3>Make the chat asynchronous</h3>
+        <h3>Asynchronous chat</h3>
         <p>
-          We wanted to eliminate active waiting, so customers could put their
-          phone down while waiting for the bank. With asynchronous chat,
-          customers send messages without waiting for an agent to connect, and
-          the agent reads them once they're available.
-        </p>
-        <p class="muted">
-          Level of change 5/5, effort 5/5, impact 5/5.
+          Customers send messages without waiting for an agent to connect, and
+          the agent reads them when they're free. Customers can put their phone
+          down without losing their place.
         </p>
 
-        <div class="strewn">
-          <figure>
-            <img
-              src="../images/ing-help-center/08_Make chat async.webp"
-              alt="Async Chat"
-            />
-            <figcaption>
-              Asynchronous chat allows customers to move in and out of their
-              chats without the session getting disconnected or timing out
-            </figcaption>
-          </figure>
-        </div>
-
-        <h3>Add a chatbot</h3>
+        <h3>A chatbot</h3>
         <p>
-          We made a chatbot! (It was a lot of work and really needs its own
-          case study.)
-        </p>
-        <p>
-          Customers still reached out to support even when the answer was in
-          the FAQs. The chatbot surfaces relevant FAQs right in the
-          conversation. This is the main reason we restructured our Help
-          content: it had to be concise and reusable across Help Center, the
-          website, and the chatbot. Since Live Chat also integrates with FB
-          Messenger, the ideal end state is the chatbot surfacing FAQs there
-          too.
-        </p>
-        <p>
-          The chatbot also lets us prioritize by filtering out questions the
-          FAQs can answer, so urgent concerns like a hacked account get faster
-          help than a question about a delayed check deposit.
-        </p>
-        <p class="muted">
-          Level of change 5/5, effort 5/5, impact 5/5.
+          Customers still reached out even when the answer was in the FAQs. The
+          chatbot surfaces relevant answers inside the conversation and filters
+          out questions the FAQs can handle, so a hacked account gets help
+          before a question about a delayed check deposit. It was a lot of
+          work, and really needs its own case study.
         </p>
 
-        <div class="strewn">
-          <figure>
-            <img
-              src="../images/ing-help-center/09_add chatbot.webp"
-              alt="Chatbot"
-            />
-            <figcaption>
-              The chatbot surfaces FAQs relevant to the customer's inquiry, with
-              a feedback option if the answer isn't helpful and they need more
-              assistance
-            </figcaption>
-          </figure>
-        </div>
-      </section>
-
-      <section class="boxed-section">
-        <h2>Key learnings</h2>
-        <ul>
+        <h2>Results</h2>
+        <ul class="cs-stats">
           <li>
-            Product analytics would have told us early whether we were on the
-            right track.
+            <span class="cs-stat-number">−23%</span>
+            <span class="cs-stat-label">Customer waiting time</span>
           </li>
           <li>
-            Sitting beside the customer care team is one of the fastest ways to
-            find gaps.
-          </li>
-          <li>
-            Collaborate with designers, engineers, and product stakeholders
-            early and often.
-          </li>
-          <li>
-            Test early and often with customers, especially for high-effort
-            features.
-          </li>
-          <li>
-            Micro-interactions are great for communicating small, important
-            nuances.
-          </li>
-          <li>
-            For customer support features, the experience has to be fast and
-            the communication clear.
+            <span class="cs-stat-number">−15%</span>
+            <span class="cs-stat-label">Average handling time</span>
           </li>
         </ul>
-      </section>
+
+        <h2>What I learned</h2>
+        <ul class="cs-learnings">
+          <li>
+            <strong>Sit beside the support team.</strong> It's one of the
+            fastest ways to find gaps.
+          </li>
+          <li>
+            <strong>Test high-effort features early.</strong> Asynchronous
+            chat and the chatbot were the riskiest bets, and the ones that most
+            needed customer feedback.
+          </li>
+          <li>
+            <strong>Set up analytics from the start.</strong> Product
+            analytics would have told us much earlier whether we were on the
+            right track.
+          </li>
+        </ul>
+      </main>
     </div>
 
     <footer class="site-footer text-secondary">

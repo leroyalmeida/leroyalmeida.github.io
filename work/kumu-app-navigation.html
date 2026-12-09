@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -21,7 +21,7 @@
     </script>
     <meta
       name="description"
-      content="Redesigning how new and existing users navigate and find key features."
+      content="Restructuring Kumu's navigation so new users could find what the app was for. Notifications views more than doubled after launch."
     />
     <link
       rel="canonical"
@@ -41,7 +41,7 @@
     />
     <meta
       property="og:description"
-      content="Redesigning how new and existing users navigate and find key features."
+      content="Restructuring Kumu's navigation so new users could find what the app was for. Notifications views more than doubled after launch."
     />
 
     <!-- Twitter -->
@@ -56,15 +56,17 @@
     />
     <meta
       property="twitter:description"
-      content="Redesigning how new and existing users navigate and find key features."
+      content="Restructuring Kumu's navigation so new users could find what the app was for. Notifications views more than doubled after launch."
     />
 
     <link rel="icon" type="image/png" href="../favicon.png" />
     <link rel="stylesheet" href="../style.css" />
     <link rel="stylesheet" href="../styles/toc.css" />
     <link rel="stylesheet" href="../styles/strewn.css" />
+    <link rel="stylesheet" href="../styles/case-study.css" />
     <script src="../scripts/toc.js" defer></script>
     <script src="../scripts/strewn.js" defer></script>
+    <script src="../scripts/case-study.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -92,7 +94,7 @@
       }
     </script>
   </head>
-  <body>
+  <body class="cs">
     <a href="#main-content" class="skip-link">Skip to content</a>
     <div class="container" id="main-content">
       <header>
@@ -114,239 +116,161 @@
           </svg>
           <span class="label mono">Back</span>
         </a>
+        <span class="cs-meta label">Kumu · 2022 · Lead designer</span>
         <h1>Kumu App Navigation Redesign</h1>
-        <p class="lead muted">
-          Redesigning how new and existing users navigate and find key features
-          and experiences in the app
+        <p class="lead">
+          Restructuring a livestreaming app so new users could find what it was
+          for.
+        </p>
+        <p class="cs-intro">
+          I led the redesign of Kumu's navigation: the information architecture,
+          interface design, prototypes, and usability tests. We cut duplicate
+          menus, moved Notifications into the main navigation bar, and shipped
+          in two phases. Notifications views more than doubled, and Wallet,
+          Profile, Missions, Watchlist, and Klips all saw more use.
         </p>
       </header>
 
-      <section class="section">
-        <div class="project-summary">
-          <div class="summary-item">
-            <span class="label">Problem</span>
-            <p>
-              How can we make the app easier to navigate for new and existing
-              users?
-            </p>
+      <main>
+        <figure class="cs-wide cs-hero">
+          <div class="cs-phones">
+            <img
+              src="../images/kumu-app-navigation/homepage-after.png"
+              alt="Redesigned homepage"
+              width="828"
+              height="1792"
+            />
+            <img
+              src="../images/kumu-app-navigation/side-menu-after.png"
+              alt="Redesigned side menu, consolidating entry points from both old menus"
+              width="828"
+              height="1792"
+            />
+            <img
+              src="../images/kumu-app-navigation/notifications-after.png"
+              alt="Notifications page, now a tab in the main navigation bar"
+              width="828"
+              height="1792"
+            />
+            <img
+              src="../images/kumu-app-navigation/public-profile-after.png"
+              alt="Redesigned public profile"
+              width="828"
+              height="1792"
+            />
           </div>
-          <div class="summary-item">
-            <span class="label">Solution</span>
-            <p>
-              Restructured the information architecture using familiar
-              navigation patterns
-            </p>
-          </div>
-          <div class="summary-item">
-            <span class="label">Impact</span>
-            <p>
-              Increased usage for Wallet, Profile, Missions, Watchlist, and
-              Klips
-            </p>
-          </div>
-          <div class="summary-item">
-            <span class="label">Role</span>
-            <p>
-              Lead designer, worked on IA, interface design, prototyping, and
-              usability tests
-            </p>
-          </div>
-        </div>
-      </section>
+          <figcaption>
+            After: the homepage, the side menu, Notifications in the main
+            navigation, and a user's public profile.
+          </figcaption>
+        </figure>
 
-      <section class="section">
+        <h2>Context</h2>
         <p>
           At the time, Kumu was the largest social entertainment app in the
           Philippines: 10+ million users (82% Millennial and GenZ), 60 million
-          visits a month, and over an hour a day per user, supporting thousands
-          of income-earning Creators in 50+ countries.
+          visits a month, and over an hour a day per user.
         </p>
         <p>
           New users came from social media ads and celebrity recommendations.
-          They knew Kumu was a livestreaming app but not what to use it for, so
-          onboarding them was one of our biggest challenges.
-        </p>
-
-        <h2>Why confused users cost money</h2>
-        <p>
+          They knew Kumu was a livestreaming app but not what to use it for.
           Users who couldn't find Wallet, Missions, or Notifications were less
-          likely to spend or build habits that drive retention. With Kumu
-          spending heavily on acquisition, every churned user was wasted
-          marketing money.
+          likely to spend or build habits, and with Kumu spending heavily on
+          acquisition, every churned user was wasted marketing money.
         </p>
-        <p>
-          Our hypothesis: a better information architecture would raise feature
-          adoption and reduce new user churn by making the app's value clear
-          from the first session.
-        </p>
-      </section>
 
-      <div class="challenge-box">
-        <blockquote>
-          "How might we make the app easier to navigate for both new and
-          existing users?"
-        </blockquote>
-      </div>
-
-      <section class="section">
-        <h2>What research and data told us</h2>
-
-        <h3>
-          New users want to establish a mental model of the app
-        </h3>
+        <h2>Why users got lost</h2>
         <p>
           “Confusion” kept coming up in app reviews. UX research found new users
-          felt the homepage was overwhelming and spent hours scrolling and
-          joining streams to figure Kumu out. Analytics showed the same thing:
-          new users' first move was clicking around to explore.
+          felt the homepage was overwhelming and spent hours joining streams to
+          figure Kumu out.
         </p>
 
-        <div class="strewn">
-          <figure>
-            <img
-              src="../images/kumu-app-navigation/user-behavior-search.png"
-              alt="A high percentage of new and existing users use Search, the side menu, Missions, and Social TV"
-            />
-            <figcaption>
-              A high percentage of new and existing users use Search, the side
-              menu, Missions, and Social TV
-            </figcaption>
-          </figure>
-          <figure>
-            <img
-              src="../images/kumu-app-navigation/user-behavior-explore.png"
-              alt="A high percentage of new users explore Search, Discover, the side menu, Missions, and Social TV."
-            />
-            <figcaption>
-              A high percentage of new users explore Search, Discover, the side
-              menu, Missions, and Social TV.
-            </figcaption>
-          </figure>
-        </div>
-
-        <div class="challenge-box">
-          <blockquote>
+        <blockquote class="cs-quote">
+          <p>
             “Daming kailangan aralin pag new users. Pumapasok ako sa streams
-            para matuto. Iniexplain lang niya kung paano gamitin. Masungit din
-            siya so hindi ko po makausap ng maayos.”
-            <br /><span class="text-secondary"
-              >(Translation: You need to learn a lot as a new user. I enter
-              streams to learn. They explain how to use it. But they’re grumpy
-              so you can’t talk to them properly.)</span
-            >
-          </blockquote>
-        </div>
+            para matuto.”
+          </p>
+          <footer>
+            You need to learn a lot as a new user. I enter streams to learn.
+            (Research participant)
+          </footer>
+        </blockquote>
 
-        <h3>
-          Kumu's app information architecture was poor
-        </h3>
-        <div class="strewn">
-          <figure>
+        <p>
+          The app had three overlapping menus. Campaigns, Missions, and
+          Leaderboard each appeared in more than one, and users asked whether
+          the Missions in the Profile menu was different from the one in the
+          side menu. The sheer number of features buried the value proposition.
+        </p>
+
+        <figure class="cs-wide">
+          <div class="cs-phones cs-phones--3">
             <img
               src="../images/kumu-app-navigation/homepage-before.webp"
               alt="Original homepage"
+              width="828"
+              height="1792"
             />
-            <figcaption>Homepage</figcaption>
-          </figure>
-          <figure>
             <img
               src="../images/kumu-app-navigation/side-menu-before.webp"
               alt="Original side menu"
+              width="828"
+              height="1792"
             />
-            <figcaption>Side Menu</figcaption>
-          </figure>
-          <figure>
             <img
               src="../images/kumu-app-navigation/profile-menu-before.webp"
-              alt="Original Profile in the main navigation"
+              alt="Original Profile menu in the main navigation"
+              width="828"
+              height="1792"
             />
-            <figcaption>Profile Menu in main navigation</figcaption>
-          </figure>
-        </div>
+          </div>
+          <figcaption>
+            Before: the homepage, the side menu, and the Profile menu, with
+            Missions, Campaigns, and Leaderboard in more than one place.
+          </figcaption>
+        </figure>
 
         <p>
-          Campaigns, Missions, and Leaderboard each appeared in more than one of
-          these menus, and our onboarding tour left the jargon unexplained.
-          Users asked what Following, Hot, Multi, Klips, and Campaigns meant,
-          and whether the Missions in the Profile menu was different from the
-          one in the side menu.
-        </p>
-        <p>
-          The sheer number of features buried the value proposition. We needed
-          to fix core navigation and steer users toward key jobs-to-be-done.
-        </p>
-
-        <div class="challenge-box">
-          <blockquote>
-            “Information architecture is the way that we arrange the parts of
-            something to make it understandable.”
-            <br /><span class="text-secondary"
-              >— Abby Covert,
-              <a href="https://www.goodreads.com/en/book/show/23557020"
-                >How to Make Sense of Any Mess</a
-              ></span
-            >
-          </blockquote>
-        </div>
-
-        <h3>
-          Notifications are a critical part of the Kumu experience
-        </h3>
-        <p>
-          Notifications usage went up after we released the “User Followed You”
-          notification, even though the page was still buried in the side menu.
-          Fewer than 25% of users opened the side menu, but 50% of those who did
-          clicked Notifications, the highest click-through rate of any item.
+          One signal stood out. Fewer than 25% of users opened the side menu,
+          but 50% of those who did clicked Notifications, the highest
+          click-through rate of any item. Users wanted it. It was just buried.
         </p>
 
         <div class="strewn">
           <figure>
             <img
-              src="../images/kumu-app-navigation/notification-engagement.png"
-              alt="Weekly engagement chart"
+              src="../images/kumu-app-navigation/side-menu-ctr.png"
+              alt="Side menu click-through rate chart"
             />
             <figcaption>
-              Sustained week-on-week engagement since the new notifications
-              launched told us the feature was valuable to users
+              50% of users who opened the side menu went to Notifications
             </figcaption>
           </figure>
           <figure>
             <img
-              src="../images/kumu-app-navigation/side-menu-ctr.png"
-              alt="Side menu click-thru rate chart"
+              src="../images/kumu-app-navigation/notification-engagement.png"
+              alt="Weekly Notifications engagement chart"
             />
             <figcaption>
-              50% of users who viewed the Side Menu opened the Notifications
-              page
+              Engagement held week on week after the “User Followed You”
+              notification launched
             </figcaption>
           </figure>
         </div>
-      </section>
 
-      <section class="section">
-        <h2>Design strategy</h2>
-        <ul>
-          <li>
-            <strong>Remove redundant elements.</strong> Streamline the menus to
-            eliminate duplicate paths.
-          </li>
-          <li>
-            <strong>Bring key features forward.</strong> Put critical features,
-            like Notifications, in the main navigation.
-          </li>
-          <li>
-            <strong>Adopt familiar patterns.</strong> Use navigation conventions
-            users already understand.
-          </li>
-        </ul>
-      </section>
-
-      <section class="section">
         <h2>Five explorations, one pick</h2>
         <p>
+          Our hypothesis: a better information architecture would raise feature
+          adoption by making the app's value clear from the first session. From
+          the research I set three goals: remove redundant paths, bring key
+          features like Notifications forward, and use navigation patterns users
+          already know.
+        </p>
+        <p>
           Kumu's Chief Product Officer drafted an initial information
-          architecture, and over the next few days I developed four more
-          explorations so we had real options to compare.
+          architecture, and I developed four more explorations so we had real
+          options to compare. I scored each one against those three goals.
         </p>
 
         <div class="strewn">
@@ -367,9 +291,9 @@
           <figure>
             <img
               src="../images/kumu-app-navigation/exploration-c.png"
-              alt="Exploration C"
+              alt="Exploration C, the recommended approach"
             />
-            <figcaption>Exploration C</figcaption>
+            <figcaption>Exploration C, the one we picked</figcaption>
           </figure>
           <figure>
             <img
@@ -379,14 +303,6 @@
             <figcaption>Exploration D</figcaption>
           </figure>
         </div>
-
-        <h3>Evaluating the tradeoffs</h3>
-        <p>
-          I scored each one against three criteria from the research:
-          familiarity (does it use patterns users know?), simplification (does
-          it cut redundant entry points?), and feature elevation (does it
-          surface Notifications?).
-        </p>
 
         <div class="table-container">
           <table class="tradeoff-table">
@@ -441,243 +357,135 @@
         </div>
 
         <p>
-          I recommended Exploration C, the only one that met all three. It
-          mirrored Instagram, Twitter, and LinkedIn, which our users already
-          knew, and it fit the CPO's strategic direction, so we moved on to
-          testing.
+          I recommended C, the only one that met all three goals. It mirrored
+          Instagram, Twitter, and LinkedIn, which our users already knew, and it
+          fit the CPO's strategic direction.
         </p>
 
-        <div class="strewn">
-          <figure>
-            <img
-              src="../images/kumu-app-navigation/exploration-c.png"
-              alt="Exploration C - the recommended approach"
-            />
-            <figcaption>
-              Exploration C: Recommended for its balance of familiarity,
-              simplification, and feature elevation
-            </figcaption>
-          </figure>
-        </div>
-      </section>
-
-      <section class="section">
         <h2>Testing before a big switch</h2>
         <p>
-          This was a massive change built on an educated guess, so with the UX
-          research team we tested whether it worked without breaking existing
-          flows. Task completion rates:
+          This was a big change built on an educated guess, so I tested it with
+          the UX research team before launch. 93.75% of participants found
+          Profile and Notifications, and everyone found Notification Settings.
         </p>
-        <ul>
-          <li>Accessing Profile: 93.75%</li>
-          <li>Accessing Notifications: 93.75%</li>
-          <li>Accessing Notification Settings: 100%</li>
-          <li>Accessing My Watchlist: 66.75%</li>
-          <li>Adding FB friends: 81.25%</li>
-          <li>Sharing profile link: 68.75%</li>
-          <li>Scanning QR code: 87.5%</li>
-          <li>Editing my address: 81.25%</li>
-        </ul>
-        <div class="challenge-box">
-          <blockquote>
-            "All of us are used to seeing notifications here [Menu Tab]. It
-            makes me want to see if I’m gaining more followers, are my friends
-            livestreaming? Notifications won’t get buried anymore."
-            <br />— Participant #2
-          </blockquote>
-        </div>
-        <div class="challenge-box">
-          <blockquote>
-            "The notifications tab at the bottom navigation is very helpful.
+
+        <blockquote class="cs-quote">
+          <p>
+            “The notifications tab at the bottom navigation is very helpful.
             Before I had difficulty in seeing my notifications because I had to
-            access the Menu and sometimes the profile page."
-            <br />— Participant #7
-          </blockquote>
-        </div>
+            access the Menu and sometimes the profile page.”
+          </p>
+          <footer>Participant #7</footer>
+        </blockquote>
 
-        <h3>Accepting two weaker results</h3>
         <p>
-          I judged the lower scores on Watchlist (66.75%) and profile link
-          sharing (68.75%) acceptable for launch. Watchlist was mostly used by
-          power users who would adapt, and link sharing was an edge case. The
-          primary flows all cleared our success threshold.
+          Two tasks scored lower: My Watchlist (66.75%) and sharing a profile
+          link (68.75%). I accepted both for launch. Watchlist was mostly used
+          by power users who would adapt, and link sharing was an edge case.
         </p>
         <p>
-          We shipped in two phases: on July 1, a Side Menu that consolidated
-          entry points from both old menus; on July 20, Notifications replaced
-          the Profile Menu in the main navigation.
+          We shipped in two phases so we could tell the effects apart. On July
+          1, a side menu that merged entry points from both old menus. On July
+          20, Notifications replaced the Profile menu in the main navigation.
         </p>
-      </section>
 
-      <section class="section">
         <h2>Results</h2>
+        <ul class="cs-stats">
+          <li>
+            <span class="cs-stat-number">2×+</span>
+            <span class="cs-stat-label"
+              >Notifications views after it moved to the main navigation</span
+            >
+          </li>
+          <li>
+            <span class="cs-stat-number">5</span>
+            <span class="cs-stat-label"
+              >Features with more use: Wallet, Profile, Missions, Watchlist, and
+              Klips</span
+            >
+          </li>
+          <li>
+            <span class="cs-stat-number">93.75%</span>
+            <span class="cs-stat-label"
+              >Found Profile and Notifications in usability tests</span
+            >
+          </li>
+        </ul>
 
-        <h3>Before</h3>
+        <figure class="cs-figure">
+          <img
+            src="../images/kumu-app-navigation/metric-notifications.png"
+            alt="Daily Notifications views, June to August 2022, old access point versus new"
+            width="1298"
+            height="434"
+          />
+          <figcaption>
+            Notifications views, June to August 2022. The July 1 dip was the
+            side menu change; the July 20 jump was Notifications moving into the
+            main navigation bar.
+          </figcaption>
+        </figure>
+
         <div class="strewn">
           <figure>
             <img
-              src="../images/kumu-app-navigation/homepage-before.webp"
-              alt="Original homepage"
-            />
-            <figcaption>Homepage</figcaption>
-          </figure>
-          <figure>
-            <img
-              src="../images/kumu-app-navigation/side-menu-before.webp"
-              alt="Original side menu"
-            />
-            <figcaption>Side Menu</figcaption>
-          </figure>
-          <figure>
-            <img
-              src="../images/kumu-app-navigation/profile-menu-before.webp"
-              alt="Original Profile Menu"
-            />
-            <figcaption>Profile Menu</figcaption>
-          </figure>
-          <figure>
-            <img
-              src="../images/kumu-app-navigation/public-profile-before.png"
-              alt="Original public profile"
-            />
-            <figcaption>User's public profile</figcaption>
-          </figure>
-        </div>
-
-        <h3>After</h3>
-        <div class="strewn">
-          <figure>
-            <img
-              src="../images/kumu-app-navigation/homepage-after.png"
-              alt="New homepage"
-            />
-            <figcaption>Homepage</figcaption>
-          </figure>
-          <figure>
-            <img
-              src="../images/kumu-app-navigation/side-menu-after.png"
-              alt="New side menu"
-            />
-            <figcaption>Side Menu</figcaption>
-          </figure>
-          <figure>
-            <img
-              src="../images/kumu-app-navigation/notifications-after.png"
-              alt="New notifications page"
-            />
-            <figcaption>Notifications page</figcaption>
-          </figure>
-          <figure>
-            <img
-              src="../images/kumu-app-navigation/public-profile-after.png"
-              alt="New public profile"
-            />
-            <figcaption>User's public profile</figcaption>
-          </figure>
-        </div>
-
-        <h3>Impact on metrics</h3>
-        <div class="strewn">
-          <figure>
-            <img
-              src="../images/kumu-app-navigation/metric-notifications.png"
-              alt="Notifications Metric"
+              src="../images/kumu-app-navigation/metric-wallet.png"
+              alt="Wallet views chart"
             />
             <figcaption>
-              <strong
-                >Notifications views more than doubled after moving to main
-                navigation.</strong
-              >
-              The July-1 dip was when we consolidated features in the Side Menu.
-              The July-20 spike was when Notifications moved to the main
-              navigation bar.
+              Wallet use rose once its duplicate entry points were merged
             </figcaption>
           </figure>
           <figure>
             <img
               src="../images/kumu-app-navigation/metric-profile.png"
-              alt="Profile Metric"
+              alt="Profile views chart"
             />
             <figcaption>
-              <strong>Profile views jumped noticeably by July 20</strong> as
-              users discovered the new access point via their avatar in the
-              header
-            </figcaption>
-          </figure>
-          <figure>
-            <img
-              src="../images/kumu-app-navigation/metric-wallet.png"
-              alt="Wallet Metric"
-            />
-            <figcaption>
-              <strong
-                >Wallet usage increased substantially once duplicate entry
-                points were consolidated.</strong
-              >
-              Users no longer had to guess which path led to their wallet.
+              Profile views jumped after July 20, through the new avatar entry
+              point
             </figcaption>
           </figure>
           <figure>
             <img
               src="../images/kumu-app-navigation/metric-missions.png"
-              alt="Missions Metric"
+              alt="Missions views chart"
             />
             <figcaption>
-              My Missions views increased substantially with improved
-              discoverability in the side menu
+              My Missions views rose with the new side menu
             </figcaption>
           </figure>
           <figure>
             <img
               src="../images/kumu-app-navigation/metric-watchlist-klips.png"
-              alt="Discovery Metric"
+              alt="My Watchlist, Klips, Shopkumu, and Ad Banner views chart"
             />
             <figcaption>
-              My Watchlist and Klips both saw meaningful upticks, along with a
-              revenue-generating Ad Banner that benefited from increased side
-              menu traffic
+              My Watchlist and Klips rose, and so did a revenue-generating Ad
+              Banner in the side menu
             </figcaption>
           </figure>
         </div>
-      </section>
 
-      <section class="boxed-section">
-        <h2>Key learnings</h2>
-        <div>
-          <ul class="key-learning-list">
-            <li>
-              <strong>Moving forward under ambiguity:</strong> Our data wasn't
-              perfect, but doing nothing cost more than testing a well-reasoned
-              hypothesis, and testing backed it with 93%+ completion on core
-              tasks.
-            </li>
-            <li>
-              <strong>Design as a research tool:</strong> With UX Research's
-              backlog full, concrete explorations got stakeholders aligned
-              faster and gave us something to test.
-            </li>
-            <li>
-              <strong>Behavioral data over stated preferences:</strong> Users
-              never asked for Notifications, but its 50% click-through from the
-              side menu showed demand that better placement could unlock.
-            </li>
-            <li>
-              <strong>Strategic prioritization in testing:</strong> Not every
-              task needed 90%+ completion, only the core ones.
-            </li>
-            <li>
-              <strong>Phased rollout as risk management:</strong> Shipping the
-              side menu change two weeks before the navigation bar change let
-              us isolate variables before the higher-stakes update.
-            </li>
-            <li>
-              <strong>Knowing when to ship:</strong> With more time, I'd have
-              improved Watchlist discoverability, but waiting would have
-              delayed the core wins for millions of users.
-            </li>
-          </ul>
-        </div>
-      </section>
+        <h2>What I learned</h2>
+        <ul class="cs-learnings">
+          <li>
+            <strong>Doing nothing cost more than a tested guess.</strong> Our
+            data wasn't perfect, but testing backed the bet with 93%+ completion
+            on core tasks.
+          </li>
+          <li>
+            <strong>Behavior beats stated preference.</strong> Users never asked
+            for Notifications, but its 50% click-through from a buried menu
+            showed the demand.
+          </li>
+          <li>
+            <strong>A phased rollout limits risk.</strong> Shipping the side
+            menu nearly three weeks before the navigation bar let us isolate
+            each change.
+          </li>
+        </ul>
+      </main>
     </div>
 
     <footer class="site-footer text-secondary">
