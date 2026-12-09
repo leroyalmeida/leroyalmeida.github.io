@@ -3,6 +3,7 @@
 .home {
   padding-top: clamp(40px, 10vh, 96px);
   padding-bottom: 64px;
+  font-size: 14px;
 }
 
 /* Intro */
@@ -12,6 +13,7 @@
 
 .home-intro h1 {
   margin: 0;
+  font-size: 28px;
 }
 
 .home-role {
@@ -29,16 +31,33 @@
 
 .home-links {
   display: flex;
-  gap: 16px;
-  margin: 20px 0 0;
+  gap: 4px;
+  margin: 16px 0 0 -7px; /* optically align the first logo with the text */
 }
 
-.home-links a,
+.home-links a {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 6px;
+  color: var(--label-color);
+}
+
+.home-links a:hover {
+  color: var(--heading-color);
+}
+
+.home-links svg {
+  width: 18px;
+  height: 18px;
+  fill: currentColor;
+}
+
 .home-intro p a {
   text-decoration-color: var(--label-color);
 }
 
-.home-links a:hover,
 .home-intro p a:hover {
   text-decoration-color: var(--heading-color);
 }
@@ -51,6 +70,7 @@
 .home-section > .label {
   display: block;
   margin-bottom: 20px;
+  font-size: 11px;
 }
 
 /* Work: years in a left column, company and case studies on the right */
@@ -75,7 +95,7 @@
 
 .job-when {
   font-family: var(--label-font);
-  font-size: 12px;
+  font-size: 11px;
   letter-spacing: 0.02em;
   color: var(--label-color);
   white-space: nowrap;
@@ -84,7 +104,7 @@
 .job-name {
   margin: 0;
   font-family: var(--font-family);
-  font-size: 16px;
+  font-size: 14px;
   font-weight: 500;
   letter-spacing: 0;
   line-height: 1.5;
@@ -130,7 +150,6 @@
 }
 
 .job-work-note {
-  font-size: 14px;
   color: var(--label-color);
 }
 
