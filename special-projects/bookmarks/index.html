@@ -54,18 +54,16 @@
 
     <link rel="icon" type="image/png" href="../../favicon.png" />
     <link rel="stylesheet" href="../../style.css" />
+    <link rel="stylesheet" href="../../styles/bookmarks.css" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;600&family=Geist:wght@400;500;600&family=Inter:wght@400;500;600&display=swap"
       rel="stylesheet"
     />
-    <style>
-      /* Styles moved to style.css */
-    </style>
   </head>
   <body>
-    <div class="container">
+    <main class="container bookmarks">
       <header>
         <a class="back-link" href="../../index.html">
           <svg
@@ -94,7 +92,7 @@
           <!-- Bookmarks will be loaded here via JS -->
         </ul>
       </section>
-    </div>
+    </main>
 
     <footer class="site-footer text-secondary">
       <div class="footer-container">
@@ -108,6 +106,11 @@
           .then((response) => response.json())
           .then((data) => {
             const list = document.getElementById("bookmarks-list");
+            // Fisher-Yates shuffle: a new order on every visit
+            for (let i = data.length - 1; i > 0; i--) {
+              const j = Math.floor(Math.random() * (i + 1));
+              [data[i], data[j]] = [data[j], data[i]];
+            }
             data.forEach((bookmark) => {
               const li = document.createElement("li");
               li.className = "card";
@@ -134,7 +137,6 @@
 
               const span = document.createElement("span");
               span.className = "mono";
-              span.style.paddingLeft = "28px"; // Align with text after favicon (16px + 12px gap)
               span.textContent = bookmark.displayUrl;
 
               a.appendChild(header);

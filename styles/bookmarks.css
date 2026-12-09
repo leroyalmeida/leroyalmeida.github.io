@@ -1,0 +1,48 @@
+/* Bookmarks: the same column, title position and type scale as the homepage
+   and case studies. */
+
+.bookmarks {
+  max-width: 600px;
+  padding-bottom: 64px;
+  font-size: 15px;
+}
+
+.bookmarks header {
+  margin-bottom: 40px;
+}
+
+.bookmarks h1 {
+  /* Starts the title 101px down, as on the other pages:
+     16px padding + 22px back link + 63px (collapses its bottom margin) */
+  margin: 63px 0 0;
+  font-size: 30px;
+}
+
+.bookmarks .lead {
+  margin: 6px 0 0;
+  font-size: 16px;
+}
+
+.bookmarks .card-grid {
+  gap: 12px;
+  margin: 0;
+}
+
+.bookmarks .card {
+  line-height: 1.7;
+}
+
+.bookmarks .card-header {
+  align-items: flex-start;
+  margin-bottom: 2px;
+}
+
+/* Centre the favicon on the title's first line */
+.bookmarks .favicon {
+  margin-top: 5px;
+}
+
+.bookmarks .card .mono {
+  padding-left: 28px; /* lines up with the title: 16px icon + 12px gap */
+  font-size: 12px;
+}
