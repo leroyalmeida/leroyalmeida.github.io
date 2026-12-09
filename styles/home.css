@@ -1,9 +1,18 @@
 /* Homepage: bio, then work grouped by company, then side projects. */
 
+/* Same column and title position as the case studies, so nothing shifts
+   when moving between pages. */
 .home {
-  padding-top: clamp(40px, 10vh, 96px);
+  max-width: 600px;
+  padding-top: 101px;
   padding-bottom: 64px;
-  font-size: 14px;
+  font-size: 15px;
+}
+
+/* Type scale matches body.cs in case-study.css */
+.home p,
+.home li {
+  line-height: 1.7;
 }
 
 /* Intro */
@@ -13,11 +22,13 @@
 
 .home-intro h1 {
   margin: 0;
-  font-size: 28px;
+  font-size: 30px;
 }
 
-.home-role {
-  margin: 4px 0 24px;
+.home .home-role {
+  margin: 6px 0 24px;
+  font-size: 16px;
+  line-height: 1.5;
   color: var(--label-color);
 }
 
@@ -70,7 +81,7 @@
 .home-section > .label {
   display: block;
   margin-bottom: 20px;
-  font-size: 11px;
+  font-size: 12px;
 }
 
 /* Work: years in a left column, company and case studies on the right */
@@ -95,7 +106,7 @@
 
 .job-when {
   font-family: var(--label-font);
-  font-size: 11px;
+  font-size: 12px;
   letter-spacing: 0.02em;
   color: var(--label-color);
   white-space: nowrap;
@@ -104,10 +115,10 @@
 .job-name {
   margin: 0;
   font-family: var(--font-family);
-  font-size: 14px;
+  font-size: 15px;
   font-weight: 500;
   letter-spacing: 0;
-  line-height: 1.5;
+  line-height: 1.7;
 }
 
 .job-name a {
